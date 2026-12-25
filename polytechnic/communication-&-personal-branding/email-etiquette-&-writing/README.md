@@ -1,4 +1,4 @@
-# 02 – Email Etiquette & Writing
+# 02 - Email Etiquette & Writing
 
 ## Overview
 

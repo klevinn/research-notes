@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains learning materials and notes for **IT2551 – Software Engineering**, covering software development processes, requirements analysis, project management, Agile methodologies, DevOps, software testing and Extreme Programming.
+This repository contains learning materials and notes for **IT2551 - Software Engineering**, covering software development processes, requirements analysis, project management, Agile methodologies, DevOps, software testing and Extreme Programming.
 
 The materials are organised by topic, with practical exercises, tutorials, assessment information and supplementary references kept in separate sections.
 
@@ -20,11 +20,11 @@ The materials are organised by topic, with practical exercises, tutorials, asses
 
 ## Repository Structure
 
-- `Lectures/` – Topic-based notes covering the available lecture materials.
-- `Practical/` – Practical exercises and applied activities.
-- `Tutorials/` – Tutorial questions and supporting materials.
-- `Assessments/` – Assessment information and revision resources.
-- `References/` – Supplementary documents, guides and reference materials.
+- `Lectures/` - Topic-based notes covering the available lecture materials.
+- `Practical/` - Practical exercises and applied activities.
+- `Tutorials/` - Tutorial questions and supporting materials.
+- `Assessments/` - Assessment information and revision resources.
+- `References/` - Supplementary documents, guides and reference materials.
 
 ## Assessments
 

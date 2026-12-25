@@ -1,4 +1,4 @@
-# 03 – Searching
+# 03 - Searching
 
 ## Overview
 

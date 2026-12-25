@@ -1,4 +1,4 @@
-# 04 – Data Classification
+# 04 - Data Classification
 
 ## Overview
 

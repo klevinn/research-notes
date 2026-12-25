@@ -1,4 +1,4 @@
-# Week 07 – Prosocial Media
+# Week 07 - Prosocial Media
 
 ## Overview
 

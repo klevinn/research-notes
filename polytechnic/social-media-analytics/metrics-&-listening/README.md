@@ -1,4 +1,4 @@
-# 03 – Social Media Metrics and Listening
+# 03 - Social Media Metrics and Listening
 
 ## Overview
 

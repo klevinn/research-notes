@@ -1,4 +1,4 @@
-# 02 – Security Threats, Attacks and Vulnerabilities
+# 02 - Security Threats, Attacks and Vulnerabilities
 
 ## Overview
 

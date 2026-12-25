@@ -1,4 +1,4 @@
-# 04 – Mood Disorders
+# 04 - Mood Disorders
 
 ## Overview
 

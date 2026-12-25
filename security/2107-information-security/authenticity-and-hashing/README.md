@@ -35,3 +35,17 @@ Digital signatures use an asymmetric key pair. A private key creates the signatu
 ## Hash trees
 
 A Merkle tree combines hashes in a tree structure. The root hash commits to the underlying collection of data. If an element changes, the hashes along its path to the root change, allowing efficient integrity checks.
+
+## Personal Research
+
+This section contains supplementary information researched independently to expand on the original course material.
+
+Hash choice should be based on the required property. SHA-2 or SHA-3 is suitable for a data digest, while password storage needs an adaptive password hashing function such as Argon2id. Applying a fast general-purpose hash to passwords does not make it expensive enough to slow a large guessing attack.
+
+A fixed digest length is not evidence of a collision: longer digests increase the cost of finding collisions, and protocol security should use a key length and hash construction appropriate to the threat model. MACs should use established constructions such as HMAC or a modern authenticated-encryption primitive.
+
+### References
+
+- [NIST FIPS 202: SHA-3 Standard](https://csrc.nist.gov/pubs/fips/202/final)
+- [NIST FIPS 180-4: Secure Hash Standard](https://csrc.nist.gov/pubs/fips/180-4/upd1/final)
+- [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)

@@ -4,53 +4,35 @@ A public-facing set of independently rewritten topic notes for CS2107. The topic
 
 ## Repository structure
 
-```text
-CS2107/
-├── README.md
-├── fundamentals/
-│   └── introduction/
-│       └── README.md
-├── cryptography/
-│   ├── encryption/
-│   │   └── README.md
-│   ├── public-key-cryptography/
-│   │   └── README.md
-│   └── authenticity-and-hashing/
-│       └── README.md
-├── authentication/
-│   └── authentication/
-│       └── README.md
-├── trust-and-certificates/
-│   └── public-key-infrastructure/
-│       └── README.md
-├── network-security/
-│   └── network-security/
-│       └── README.md
-├── software-security/
-│   └── secure-programming/
-│       └── README.md
-├── web-security/
-│   └── web-security/
-│       └── README.md
-└── access-control/
-    └── access-control/
-        └── README.md
-```
+`	ext
+2107-information-security/
+|-- README.md
+|-- introduction/README.md
+|-- encryption/README.md
+|-- public-key-cryptography/README.md
+|-- authenticity-and-hashing/README.md
+|-- authentication/README.md
+|-- public-key-infrastructure/README.md
+|-- network-security/README.md
+|-- secure-programming/README.md
+|-- web-security/README.md
+-- access-control/README.md
+` 
 
 ## Topic index
 
 | Folder | Coverage |
 |---|---|
-| [Introduction](fundamentals/introduction/README.md) | Security requirements and threat modelling |
-| [Encryption](cryptography/encryption/README.md) | Symmetric encryption, block cipher modes, malleability, and padding-oracle risks |
-| [Public-Key Cryptography](cryptography/public-key-cryptography/README.md) | RSA, Diffie-Hellman, digital signatures, and forward secrecy |
-| [Authenticity and Hashing](cryptography/authenticity-and-hashing/README.md) | Hash properties, birthday bound, MACs, signatures, and Merkle trees |
-| [Authentication](authentication/authentication/README.md) | Passwords, multi-factor authentication, biometrics, and challenge-response |
-| [PKI](trust-and-certificates/public-key-infrastructure/README.md) | Certificates, CAs, chain of trust, expiry, and revocation |
-| [Network Security](network-security/network-security/README.md) | Network attacker capabilities and network security controls |
-| [Secure Programming](software-security/secure-programming/README.md) | Memory safety, format strings, TOCTTOU, and mitigations |
-| [Web Security](web-security/web-security/README.md) | Cookies, SOP, CSRF, XSS, and SQL injection |
-| [Access Control](access-control/access-control/README.md) | DAC, MAC, RBAC, ACLs, capabilities, Unix permissions, Bell-LaPadula, and Biba |
+| [Introduction](introduction/README.md) | Security requirements and threat modelling |
+| [Encryption](encryption/README.md) | Symmetric encryption, block cipher modes, malleability, and padding-oracle risks |
+| [Public-Key Cryptography](public-key-cryptography/README.md) | RSA, Diffie-Hellman, digital signatures, and forward secrecy |
+| [Authenticity and Hashing](authenticity-and-hashing/README.md) | Hash properties, birthday bound, MACs, signatures, and Merkle trees |
+| [Authentication](authentication/README.md) | Passwords, multi-factor authentication, biometrics, and challenge-response |
+| [PKI](public-key-infrastructure/README.md) | Certificates, CAs, chain of trust, expiry, and revocation |
+| [Network Security](network-security/README.md) | Network attacker capabilities and network security controls |
+| [Secure Programming](secure-programming/README.md) | Memory safety, format strings, TOCTTOU, and mitigations |
+| [Web Security](web-security/README.md) | Cookies, SOP, CSRF, XSS, and SQL injection |
+| [Access Control](access-control/README.md) | DAC, MAC, RBAC, ACLs, capabilities, Unix permissions, Bell-LaPadula, and Biba |
 
 ## Source and scope
 

@@ -1,4 +1,4 @@
-# 02 – Gender Equality
+# 02 - Gender Equality
 
 **Original material:** `2. Gender Equality_Learners.pdf`
 

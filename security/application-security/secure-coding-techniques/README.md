@@ -1,4 +1,4 @@
-# Topic 02a – Secure Coding Techniques
+# Topic 02a - Secure Coding Techniques
 
 ## Overview
 
@@ -87,7 +87,7 @@ Security features should be considered as part of the application's overall desi
 - Consider concurrency-related risks.
 - Use testing and verification tools to identify security problems.
 
-# Topic 02b – Threat Modelling
+## Topic 02b - Threat Modelling
 
 ## Overview
 

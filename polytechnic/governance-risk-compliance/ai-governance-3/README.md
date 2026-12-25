@@ -1,4 +1,4 @@
-# 11 – AI Ethics and Governance 3
+# 11 - AI Ethics and Governance 3
 
 ## Overview
 

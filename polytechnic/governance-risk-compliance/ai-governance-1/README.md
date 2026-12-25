@@ -1,4 +1,4 @@
-# 09 – AI Ethics and Governance 1
+# 09 - AI Ethics and Governance 1
 
 ## Overview
 

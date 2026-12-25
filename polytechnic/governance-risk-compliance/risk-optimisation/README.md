@@ -1,4 +1,4 @@
-# 05 – Risk Optimisation
+# 05 - Risk Optimisation
 
 ## Overview
 

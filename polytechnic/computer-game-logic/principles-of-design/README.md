@@ -1,4 +1,4 @@
-# Week 05 – Principles of Game Design and Logic
+# Week 05 - Principles of Game Design and Logic
 
 ## Overview
 

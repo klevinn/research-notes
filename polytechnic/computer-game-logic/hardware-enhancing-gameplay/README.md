@@ -1,4 +1,4 @@
-# Week 07 – Hardware Enhancing Gameplay 1
+# Week 07 - Hardware Enhancing Gameplay 1
 
 ## Overview
 
@@ -14,7 +14,7 @@ The lecture focuses on hardware enhancements to gameplay.
 
 This topic is part of the module's broader exploration of how gameplay can be enhanced through both hardware and software.
 
-# Week 17 – Hardware to Enhance Gameplay 2
+## Week 17 - Hardware to Enhance Gameplay 2
 
 ## Overview
 

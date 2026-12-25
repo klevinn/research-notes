@@ -1,4 +1,4 @@
-# 15 – Transaction Management
+# 15 - Transaction Management
 
 ## Overview
 

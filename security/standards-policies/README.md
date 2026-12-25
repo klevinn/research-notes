@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains learning materials and notes for **IT2556 – Information Security Standards, Policies and Audit**.
+This repository contains learning materials and notes for **IT2556 - Information Security Standards, Policies and Audit**.
 
 The module covers information systems auditing, management and application controls, audit evidence, risk management, information security policies, security standards, IT governance and personal data protection.
 
@@ -32,8 +32,8 @@ It explores how organisations establish controls, assess risks and evaluate whet
 
 The archive contains two assessment workbooks:
 
-1. **Security Policy Workbook** – Develop policy statements for an organisation, identify target user groups and risks, map policies to ISO 27002 controls, and propose risk management techniques and non-compliance consequences.
-2. **PDPA Comparison Workbook** – Compare Singapore's PDPA obligations with those of an overseas jurisdiction.
+1. **Security Policy Workbook** - Develop policy statements for an organisation, identify target user groups and risks, map policies to ISO 27002 controls, and propose risk management techniques and non-compliance consequences.
+2. **PDPA Comparison Workbook** - Compare Singapore's PDPA obligations with those of an overseas jurisdiction.
 
 The supplied workbooks contain completed student responses and should remain private if this repository is published publicly.
 

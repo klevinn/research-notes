@@ -1,4 +1,4 @@
-# Week 7 Lesson 1 – Retrieving Stored Data
+# Week 7 Lesson 1 - Retrieving Stored Data
 
 ## 1. Retrieving User Records
 
@@ -58,7 +58,7 @@ The Customer records are retrieved and displayed using a similar approach.
 
 Week 7 Lesson 1 demonstrates how to retrieve persistent objects from shelve, pass them to templates, and display collections of records using Jinja2.
 
-# Week 7 Lesson 2 – Updating Stored Data
+## Week 7 Lesson 2 - Updating Stored Data
 
 ## 1. Updating User Records
 
@@ -111,7 +111,7 @@ The application adds an Update Customer function and the corresponding template 
 
 Week 7 Lesson 2 demonstrates how to retrieve an existing record, populate a form, validate updated information, and save the changes back into persistent storage.
 
-# Week 8 – Deleting Stored Data
+## Week 8 - Deleting Stored Data
 
 ## 1. Deleting User Records
 

@@ -1,4 +1,4 @@
-# 02 – Data Security Policies and Governance
+# 02 - Data Security Policies and Governance
 
 ## Overview
 

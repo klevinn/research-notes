@@ -1,4 +1,4 @@
-# Week 02 – History of Video Games
+# Week 02 - History of Video Games
 
 ## Overview
 
@@ -14,7 +14,7 @@ The lecture is titled *History of Video Games*. Its place in the module schedule
 
 The development of video games should be understood in the context of changes in the industry and the platforms through which games are produced and experienced.
 
-# Week 03 – Game Markets, Business and Industry
+## Week 03 - Game Markets, Business and Industry
 
 ## Overview
 

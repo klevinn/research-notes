@@ -1,4 +1,4 @@
-# IT1566 – App Development Project
+# IT1566 - App Development Project
 
 This repository contains learning materials, practical exercises, project documentation, and application development resources from the IT1566 App Development Project module.
 

@@ -1,4 +1,4 @@
-# 01 – Security Architecture and Frameworks
+# 01 - Security Architecture and Frameworks
 
 ## Overview
 
@@ -24,7 +24,7 @@ Organisations may customise or combine frameworks to meet their operational need
 
 ## 3. Common Security Frameworks
 
-### TOGAF – The Open Group Architecture Framework
+### TOGAF - The Open Group Architecture Framework
 - Provides supporting tools for developing enterprise architecture.
 - Starts with the business view before moving into technology and information.
 - Focuses on the preliminary phases of security architecture and organisational goals.

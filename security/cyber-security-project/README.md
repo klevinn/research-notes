@@ -4,7 +4,7 @@ This repository contains learning materials, practical exercises, project docume
 
 ## Assessments
 
-### 1. Practical Assignment – Exploitation Discovery
+### 1. Practical Assignment - Exploitation Discovery
 
 The assignment focuses on:
 - Studying vulnerabilities through Immersive Labs.

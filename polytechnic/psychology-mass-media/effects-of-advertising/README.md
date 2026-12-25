@@ -1,4 +1,4 @@
-# Week 08 – Effects of Advertising
+# Week 08 - Effects of Advertising
 
 ## Overview
 

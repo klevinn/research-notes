@@ -1,4 +1,4 @@
-# 02 – Network Monitoring and Basic Security
+# 02 - Network Monitoring and Basic Security
 
 ## Overview
 

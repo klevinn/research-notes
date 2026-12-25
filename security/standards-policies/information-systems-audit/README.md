@@ -1,4 +1,4 @@
-# 02 – Information Systems Audit
+# 02 - Information Systems Audit
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 07 – Data Leakage Protection
+# 07 - Data Leakage Protection
 
 ## Overview
 

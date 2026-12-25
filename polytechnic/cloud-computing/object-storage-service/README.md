@@ -1,4 +1,4 @@
-# 05 – Object Storage Service (OSS)
+# 05 - Object Storage Service (OSS)
 
 **Original material:** `05_81002_OSS.pdf`
 

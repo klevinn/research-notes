@@ -1,4 +1,4 @@
-# 08 – Firewalls
+# 08 - Firewalls
 
 ## Overview
 

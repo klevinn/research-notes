@@ -1,4 +1,4 @@
-# 03 – Strategic Management
+# 03 - Strategic Management
 
 ## Overview
 

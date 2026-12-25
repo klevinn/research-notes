@@ -1,4 +1,4 @@
-# 02 – Social Media Marketing and Platforms
+# 02 - Social Media Marketing and Platforms
 
 ## Overview
 

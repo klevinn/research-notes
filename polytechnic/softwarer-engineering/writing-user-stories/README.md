@@ -1,4 +1,4 @@
-# 07 – Agile Software Development: Writing User Stories
+# 07 - Agile Software Development: Writing User Stories
 
 ## Overview
 
@@ -45,6 +45,6 @@ The topic considers how to write useful user stories and identify stories that a
 
 ## Related Tutorial
 
-**Tutorial 07 – Agile Software Development Sprint**
+**Tutorial 07 - Agile Software Development Sprint**
 
 The tutorial applies Agile and Scrum concepts to sprint planning, progress monitoring and user-story work.

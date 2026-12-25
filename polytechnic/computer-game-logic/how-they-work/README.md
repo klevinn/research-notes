@@ -1,4 +1,4 @@
-# Week 04 – How Game Developers Work 1
+# Week 04 - How Game Developers Work 1
 
 ## Overview
 
@@ -14,7 +14,7 @@ The supplied lecture title establishes the focus as the work and practices of ga
 
 This topic provides development-industry context before the module moves into game design principles, balancing and gameplay enhancements.
 
-# Week 16 – How Do Developers Work 2
+## Week 16 - How Do Developers Work 2
 
 ## Overview
 

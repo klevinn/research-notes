@@ -1,4 +1,4 @@
-# Topic 12 – Application Layer
+# Topic 12 - Application Layer
 
 ## 1. Application Layer
 

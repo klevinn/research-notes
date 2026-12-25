@@ -1,6 +1,6 @@
 # Cyber Security Attack & Defence
 
-This repository contains materials and documentation for **IT3553 – Cyber Security Attack & Defence**.
+This repository contains materials and documentation for **IT3553 - Cyber Security Attack & Defence**.
 
 The root README focuses on the module's practical assignment, while the `Lectures/` directory contains consolidated notes on the concepts covered throughout the module.
 
@@ -23,7 +23,7 @@ The assignment aimed to provide practical experience in penetration testing thro
 | Part A | Complete the assigned Immersive Labs activities | Activity report |
 | Part B & C | Compromise two seperate Hack The Box machine and document the assessment |
 
-### Part A – Immersive Labs
+### Part A - Immersive Labs
 
 Part A involved completing assigned Immersive Labs activities and recording the completed exercises.
 

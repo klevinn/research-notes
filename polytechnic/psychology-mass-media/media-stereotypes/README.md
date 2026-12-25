@@ -1,4 +1,4 @@
-# Week 15 – Media Stereotypes
+# Week 15 - Media Stereotypes
 
 ## Overview
 

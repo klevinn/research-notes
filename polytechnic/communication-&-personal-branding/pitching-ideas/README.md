@@ -1,4 +1,4 @@
-# 01 – Pitching Your Ideas
+# 01 - Pitching Your Ideas
 
 ## Overview
 

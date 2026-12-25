@@ -1,4 +1,4 @@
-# 01 – Python Overview
+# 01 - Python Overview
 
 ## Overview
 
@@ -6,7 +6,7 @@ This topic introduces Python programming fundamentals, covering data types, oper
 
 It establishes the programming knowledge needed to implement algorithms and data structures throughout the module.
 
-## Part 1 – Python Types and Operators
+## Part 1 - Python Types and Operators
 
 ### 1. Python Interpreter
 
@@ -24,7 +24,7 @@ The lecture covers operators used to manipulate values and expressions in Python
 
 These provide the foundation for writing calculations, comparisons and logical conditions.
 
-## Part 2 – Python Functions and Control Flow
+## Part 2 - Python Functions and Control Flow
 
 ### 4. Program Structure
 

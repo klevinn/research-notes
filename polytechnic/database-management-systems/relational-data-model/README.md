@@ -1,4 +1,4 @@
-# 03 – Relational Data Model
+# 03 - Relational Data Model
 
 ## Overview
 

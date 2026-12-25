@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains learning materials and notes for **IT2552 – Database Management Systems**.
+This repository contains learning materials and notes for **IT2552 - Database Management Systems**.
 
 The module covers relational database concepts, database modelling and design, SQL, database administration, security, transaction management and emerging database technologies.
 
@@ -13,23 +13,23 @@ The main learning outcomes include:
 
 ## Topics Covered
 
-### Part I – Database Concepts
+### Part I - Database Concepts
 - Introduction to Database Systems
 - Relational Data Model
 
-### Part II – SQL and Database Administration
+### Part II - SQL and Database Administration
 - Structured Query Language (SQL)
 - Database Administration and Security
 - Transaction Management
 
-### Part III – Database Development
+### Part III - Database Development
 - Entity-Relationship Modelling
 - Logical Database Design
 - Normalization
 - Physical Database Design
 - Overview of Database Development
 
-### Part IV – Emerging Database Technology
+### Part IV - Emerging Database Technology
 - Data Warehousing
 - Data Lakes
 - NoSQL and other emerging database technologies

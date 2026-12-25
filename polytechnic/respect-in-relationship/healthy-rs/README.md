@@ -1,4 +1,4 @@
-# 01 – Healthy Relationships
+# 01 - Healthy Relationships
 
 **Original material:** `1. Healthy Relationships_Learners.pdf`
 

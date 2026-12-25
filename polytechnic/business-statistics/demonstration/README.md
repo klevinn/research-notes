@@ -1,4 +1,4 @@
-# Excel Demonstration – Regression Analysis
+# Excel Demonstration - Regression Analysis
 
 ## Overview
 

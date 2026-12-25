@@ -1,4 +1,4 @@
-# 06 – Access Control Lists
+# 06 - Access Control Lists
 
 ## Overview
 

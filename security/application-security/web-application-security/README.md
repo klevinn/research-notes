@@ -1,4 +1,4 @@
-# Topic 03a – Web Application Security 1
+# Topic 03a - Web Application Security 1
 
 ## Overview
 
@@ -26,7 +26,7 @@ The lecture introduces three common Unicode encodings:
 
 | Encoding | Description from lecture |
 |---|---|
-| UTF-8 | Uses one to four bytes. Values 0–127 use the first byte and match ASCII. |
+| UTF-8 | Uses one to four bytes. Values 0-127 use the first byte and match ASCII. |
 | UTF-16 | Uses two or four bytes. |
 | UTF-32 | Uses four bytes. |
 
@@ -64,7 +64,7 @@ Correct handling of input, output and encoded data is important when building se
 - HTML encoding is relevant to safe handling and display of web content.
 - Web application testing tools help developers examine application behaviour.
 
-# Topic 03b – Web Application Security 2
+## Topic 03b - Web Application Security 2
 
 ## Overview
 
@@ -89,7 +89,7 @@ It also references tools and resources such as:
 - OWASP Proactive Controls
 - OWASP Testing Guide
 
-## OWASP Top 10 – 2017
+## OWASP Top 10 - 2017
 
 The lecture lists the following categories:
 
@@ -108,7 +108,7 @@ The lecture lists the following categories:
 
 These are the classifications used in the supplied 2017 lecture material.
 
-## A1 – Injection
+## A1 - Injection
 
 Injection occurs when an application causes an interpreter to process unintended commands or data as executable instructions.
 
@@ -141,7 +141,7 @@ Bind variables help the interpreter distinguish between code and data.
 - Parameterised queries and appropriate input validation are important prevention techniques.
 - The OWASP 2017 classification should be treated as historical course material, not the current OWASP list.
 
-# Topic 03c – Web Application Security 3
+## Topic 03c - Web Application Security 3
 
 ## Overview
 
@@ -149,7 +149,7 @@ This lecture continues the study of web application security and focuses on addi
 
 The supplied lecture uses the OWASP Top 10 2017 classification.
 
-## A6 – Security Misconfiguration
+## A6 - Security Misconfiguration
 
 Security misconfiguration can occur in many parts of an application environment, including:
 
@@ -198,4 +198,19 @@ The lecture connects application-security controls with the risks introduced by 
 - Configuration information should be protected.
 - Software and deployed environments should be maintained and hardened.
 - Logging and monitoring are important parts of application security.
+
+## Personal Research
+
+This section contains supplementary information researched independently to expand on the original course material.
+
+The OWASP Top 10 is updated periodically. The 2025 release groups current web risks under categories that differ from the 2017 courseware. The historical 2017 names in this document should therefore be used to understand the original lectures, not as the current OWASP ranking.
+
+The 2025 list includes Broken Access Control, Security Misconfiguration, Software Supply Chain Failures, Cryptographic Failures, Injection, Insecure Design, Authentication Failures, Software or Data Integrity Failures, Security Logging and Alerting Failures, and Mishandling of Exceptional Conditions.
+
+These categories overlap. For example, SQL injection is an injection failure, while weak key selection or outdated cryptographic algorithms is a cryptographic failure. Choosing the appropriate category in a threat model is useful, but the specific failure and mitigation should be described rather than inferred from the category name alone.
+
+### References
+
+- [OWASP Top 10:2025](https://owasp.org/Top10/2025/)
+- [OWASP Application Security Verification Standard](https://asvs.owasp.org/)
 

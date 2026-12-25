@@ -1,4 +1,4 @@
-# Topic 06A – IPv4 Addressing I
+# Topic 06A - IPv4 Addressing I
 
 ## 1. IPv4 Address Structure
 
@@ -80,7 +80,7 @@ IPv4 addresses can be assigned:
 
 IPv4 addressing uses 32-bit addresses. Understanding binary conversion and subnet masks is essential for identifying network and host portions.
 
-# Topic 06B – IPv4 Addressing II
+## Topic 06B - IPv4 Addressing II
 
 ## 1. Subnet Masks and Prefix Lengths
 
@@ -127,9 +127,9 @@ The slides identify three private IPv4 ranges:
 
 | Private Range | CIDR |
 |---|---|
-| 10.0.0.0 – 10.255.255.255 | 10.0.0.0/8 |
-| 172.16.0.0 – 172.31.255.255 | 172.16.0.0/12 |
-| 192.168.0.0 – 192.168.255.255 | 192.168.0.0/16 |
+| 10.0.0.0 - 10.255.255.255 | 10.0.0.0/8 |
+| 172.16.0.0 - 172.31.255.255 | 172.16.0.0/12 |
+| 192.168.0.0 - 192.168.255.255 | 192.168.0.0/16 |
 
 Private addresses are not directly routable across the public Internet.
 

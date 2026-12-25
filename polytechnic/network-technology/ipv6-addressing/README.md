@@ -1,4 +1,4 @@
-# Topic 07 – IPv6 Addressing
+# Topic 07 - IPv6 Addressing
 
 ## 1. Why IPv6?
 
@@ -37,7 +37,7 @@ Example:
 
 Hexadecimal is base 16 and uses:
 
-`0–9` and `A–F`
+`0-9` and `A-F`
 
 Each hexadecimal digit represents four binary bits.
 

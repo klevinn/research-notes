@@ -1,4 +1,4 @@
-# Topic 11 – Transport Layer
+# Topic 11 - Transport Layer
 
 ## 1. Role of the Transport Layer
 

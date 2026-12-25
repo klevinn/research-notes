@@ -1,4 +1,4 @@
-# 05 – Project Management
+# 05 - Project Management
 
 ## Overview
 
@@ -49,6 +49,6 @@ The topic introduces stakeholder management, Change Control Boards (CCB), change
 
 ## Related Tutorial
 
-**Tutorial 04 – Project Management**
+**Tutorial 04 - Project Management**
 
 The tutorial covers project management terminology, scope creep, task dependencies, critical paths and slack time.

@@ -1,4 +1,4 @@
-# 09 – Topic Modelling
+# 09 - Topic Modelling
 
 ## Overview
 

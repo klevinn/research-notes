@@ -1,4 +1,4 @@
-# 04 – Asymmetric Algorithms
+# 04 - Asymmetric Algorithms
 
 ## Overview
 

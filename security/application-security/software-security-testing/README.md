@@ -1,4 +1,4 @@
-# Topic 05 – Software Security Testing
+# Topic 05 - Software Security Testing
 
 ## Overview
 

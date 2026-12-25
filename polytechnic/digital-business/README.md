@@ -1,4 +1,4 @@
-# IT1563 – Digital Business
+# IT1563 - Digital Business
 
 This repository contains the available learning and project materials collected for the IT1563 Digital Business module.
 

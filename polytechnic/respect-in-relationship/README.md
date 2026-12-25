@@ -6,14 +6,14 @@ The notes in this repository are organised around the four main learner topics, 
 
 ## Module Topics
 
-1. **Healthy Relationships** – Understanding relationships in different settings, including family, friendships, romantic relationships and the workplace.
-2. **Gender Equality** – Examining gender stereotypes, social expectations and equality at home and at work.
-3. **Respect & Responsible Behaviour** – Understanding relationship norms, personal boundaries, consent and responsible behaviour.
-4. **Sexual Misconduct** – Identifying different forms of sexual misconduct, understanding prevention and knowing where support is available.
+1. **Healthy Relationships** - Understanding relationships in different settings, including family, friendships, romantic relationships and the workplace.
+2. **Gender Equality** - Examining gender stereotypes, social expectations and equality at home and at work.
+3. **Respect & Responsible Behaviour** - Understanding relationship norms, personal boundaries, consent and responsible behaviour.
+4. **Sexual Misconduct** - Identifying different forms of sexual misconduct, understanding prevention and knowing where support is available.
 
 ## In-Course Assessments
 
-### ICA 1 – Healthy Relationships & Gender Equality
+### ICA 1 - Healthy Relationships & Gender Equality
 
 ICA 1 covers the first two topics.
 
@@ -25,7 +25,7 @@ ICA 1 covers the first two topics.
   - Consider societal gender stereotypes.
   - Propose ways to address stigma surrounding stay-at-home fathers in Singapore.
 
-### ICA 2 – Respect & Responsible Behaviour
+### ICA 2 - Respect & Responsible Behaviour
 
 ICA 2 covers the final two topics.
 

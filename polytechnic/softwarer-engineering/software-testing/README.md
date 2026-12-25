@@ -1,4 +1,4 @@
-# 13 – Software Testing I
+# 13 - Software Testing I
 
 ## Overview
 
@@ -36,7 +36,7 @@ The topic also introduces different categories of software testing.
 
 Testing is an important part of software development, helping identify defects and provide confidence that a system meets its expected behaviour.
 
-# 14 – Software Testing II
+## 14 - Software Testing II
 
 ## Overview
 
@@ -56,11 +56,17 @@ Black-box testing examines software functionality without relying on knowledge o
 
 The lecture covers techniques for constructing test cases based on expected system behaviour.
 
+Equivalence partitioning divides inputs into groups that should receive similar behaviour. Boundary-value analysis tests values immediately around boundaries because implementation errors often occur at those edges.
+
+For a field that accepts ages from 18 to 65, representative values might include 17, 18, 65 and 66. These tests do not prove every valid age works, but they cover invalid values and the two boundary transitions.
+
 ### 3. White-Box Testing
 
 White-box testing considers the internal structure and logic of a program.
 
 The topic introduces path testing as a white-box testing technique.
+
+Statement and branch coverage can help identify which paths have or have not executed. Coverage is a useful measure of test execution, not proof that the tests are correct or complete.
 
 ### 4. Constructing Test Cases
 

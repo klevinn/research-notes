@@ -1,4 +1,4 @@
-# Week 12 – Powergaming Strategies: Gamer Psychology
+# Week 12 - Powergaming Strategies: Gamer Psychology
 
 ## Overview
 
@@ -16,7 +16,7 @@ It is listed as a self-directed learning topic in the supplied module schedule.
 
 Player behaviour and psychology are important considerations when examining how games are played and experienced.
 
-# Week 14 – Powergaming Strategies: Design Features and Flaws
+## Week 14 - Powergaming Strategies: Design Features and Flaws
 
 ## Overview
 

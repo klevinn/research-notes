@@ -1,4 +1,4 @@
-# 03 – Cover Letter & Resume
+# 03 - Cover Letter & Resume
 
 ## Overview
 

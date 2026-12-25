@@ -1,4 +1,4 @@
-# 02 – Elastic Compute Service (ECS)
+# 02 - Elastic Compute Service (ECS)
 
 **Original material:** `02_81002_ECS.pdf`
 

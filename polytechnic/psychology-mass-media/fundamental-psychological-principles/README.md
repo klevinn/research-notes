@@ -1,4 +1,4 @@
-# Week 04 – Fundamental Psychological Principles I
+# Week 04 - Fundamental Psychological Principles I
 
 ## Overview
 
@@ -53,11 +53,11 @@ The topic covers:
 
 ## Related Assessment
 
-**ICA 1 – Fundamental Psychological Principles**
+**ICA 1 - Fundamental Psychological Principles**
 
 The assignment guide includes questions on Freudian slips and defence mechanisms, requiring both explanations and personal reflections.
 
-# Week 05 – Fundamental Psychological Principles II
+## Week 05 - Fundamental Psychological Principles II
 
 ## Overview
 
@@ -122,6 +122,6 @@ The lecture concludes that different perspectives can provide useful insights in
 
 ## Related Assessment
 
-**ICA 1 – Fundamental Psychological Principles**
+**ICA 1 - Fundamental Psychological Principles**
 
 The assignment guide includes questions on reinforcement, punishment and Maslow's Hierarchy of Needs.

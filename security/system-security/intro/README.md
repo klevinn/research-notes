@@ -1,4 +1,4 @@
-# 01 – Introduction to Directory Services
+# 01 - Introduction to Directory Services
 
 ## Overview
 

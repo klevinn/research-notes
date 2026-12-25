@@ -1,4 +1,4 @@
-# 07 – Principles of COBIT 2019
+# 07 - Principles of COBIT 2019
 
 ## Overview
 

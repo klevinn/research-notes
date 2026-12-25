@@ -1,4 +1,4 @@
-# 08 – Operating System Artifacts and Timeline Analysis
+# 08 - Operating System Artifacts and Timeline Analysis
 
 ## Overview
 
@@ -6,7 +6,7 @@ This topic examines operating system artifacts that may provide information abou
 
 The lecture sequence covers Windows, Linux, and macOS artifacts.
 
-## Part A – Windows Artifacts
+## Part A - Windows Artifacts
 
 ### 1. Windows Registry
 
@@ -42,7 +42,7 @@ The practical material includes analysis of:
 - Application events.
 - System events.
 
-## Part B – Linux and macOS Artifacts
+## Part B - Linux and macOS Artifacts
 
 ### 4. Linux User and System Activities
 
@@ -50,13 +50,13 @@ The lecture introduces artifacts associated with user and system activity on Lin
 
 Examples include command history and other operating system records.
 
-### 5. Browser Forensics – Firefox
+### 5. Browser Forensics - Firefox
 
 Firefox stores browser-related information that can be examined during an investigation.
 
 The lecture introduces the analysis of Firefox artifacts.
 
-## Part C – Timeline Analysis
+## Part C - Timeline Analysis
 
 ### 6. Computer Timestamps
 

@@ -1,4 +1,4 @@
-# Week 2 – Navigation and Templates
+# Week 2 - Navigation and Templates
 
 ## 1. Project Guidebook
 

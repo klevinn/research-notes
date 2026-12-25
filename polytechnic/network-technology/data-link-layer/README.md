@@ -1,4 +1,4 @@
-# Topic 04 – Data Link Layer
+# Topic 04 - Data Link Layer
 
 ## 1. Purpose of the Data Link Layer
 

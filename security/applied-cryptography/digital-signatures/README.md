@@ -1,4 +1,4 @@
-# 06 – Digital Signatures
+# 06 - Digital Signatures
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Topic 09 – IPv4 Subnetting
+# Topic 09 - IPv4 Subnetting
 
 ## 1. Network Segmentation
 

@@ -1,4 +1,4 @@
-# IT1562 – Network Technology
+# IT1562 - Network Technology
 
 This repository contains lecture notes, practical exercises, tutorials, revision materials, and supporting resources from the IT1562 Network Technology module.
 

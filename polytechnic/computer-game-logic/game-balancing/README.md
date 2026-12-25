@@ -1,4 +1,4 @@
-# Week 06 – Game Balancing
+# Week 06 - Game Balancing
 
 ## Overview
 

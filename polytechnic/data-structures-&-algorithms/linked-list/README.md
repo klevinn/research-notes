@@ -1,4 +1,4 @@
-# 11 – Linked Lists
+# 11 - Linked Lists
 
 ## Overview
 

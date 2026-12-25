@@ -1,4 +1,4 @@
-# 07 – Managing and Recovering Active Directory Domain Services
+# 07 - Managing and Recovering Active Directory Domain Services
 
 ## Overview
 
@@ -32,10 +32,10 @@ Replication provides redundancy and helps maintain directory consistency.
 
 The lecture identifies several important database files:
 
-- `Ntds.dit` – Main AD DS database.
-- `Edb*.log` – Transaction logs.
-- `Edb.chk` – Database checkpoint file.
-- `Edbres00001.jrs` and `Edbres00002.jrs` – Reserved transaction log files.
+- `Ntds.dit` - Main AD DS database.
+- `Edb*.log` - Transaction logs.
+- `Edb.chk` - Database checkpoint file.
+- `Edbres00001.jrs` and `Edbres00002.jrs` - Reserved transaction log files.
 
 The default database location is `%SystemRoot%\NTDS`.
 

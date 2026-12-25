@@ -94,7 +94,7 @@ A well-functioning CSOC coordinates different security functions to enable faste
 
 The lecture introduces a three-tier incident handling model.
 
-### 6.1 Tier 1 – Monitoring and Triage
+### 6.1 Tier 1 - Monitoring and Triage
 
 Tier 1 responsibilities include:
 - Real-time alert triage.
@@ -102,7 +102,7 @@ Tier 1 responsibilities include:
 - Answering user calls.
 - Escalating alerts when they reach the appropriate threshold.
 
-### 6.2 Tier 2 – Containment and Remediation
+### 6.2 Tier 2 - Containment and Remediation
 
 Tier 2 handles incidents requiring further investigation and response.
 
@@ -111,7 +111,7 @@ Its responsibilities include:
 - Remediation.
 - Further analysis of escalated incidents.
 
-### 6.3 Tier 3 – Forensics and Investigation
+### 6.3 Tier 3 - Forensics and Investigation
 
 Tier 3 performs in-depth analysis to determine what actually happened.
 

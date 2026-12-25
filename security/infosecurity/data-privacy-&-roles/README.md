@@ -1,10 +1,10 @@
-# 03 – Data Privacy and Roles
+# 03 - Data Privacy and Roles
 
 ## Overview
 
 This topic covers two important aspects of data governance: protecting individuals' privacy and defining responsibilities for organisational data security.
 
-## Part 1 – Data Privacy
+## Part 1 - Data Privacy
 
 ### 1. Data Privacy Regulations
 
@@ -16,7 +16,7 @@ Different countries and regions may establish their own regulations based on the
 
 Organisations handling personal data from different countries must consider the applicable regulations and laws.
 
-## Part 2 – Data Security Roles
+## Part 2 - Data Security Roles
 
 ### 2. Responsibilities in Data Security
 

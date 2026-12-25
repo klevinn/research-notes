@@ -1,4 +1,4 @@
-# 03 – Risk Management in Audit
+# 03 - Risk Management in Audit
 
 ## Overview
 

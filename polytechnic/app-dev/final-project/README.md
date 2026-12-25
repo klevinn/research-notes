@@ -1,4 +1,4 @@
-# Final Application – DoctorOnTheGo
+# Final Application - DoctorOnTheGo
 
 ## 1. Overview
 

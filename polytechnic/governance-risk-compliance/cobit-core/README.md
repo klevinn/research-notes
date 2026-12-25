@@ -1,4 +1,4 @@
-# 08 – COBIT Core
+# 08 - COBIT Core
 
 ## Overview
 
@@ -10,7 +10,7 @@ COBIT 2019 defines five generic governance processes and a number of management 
 
 ### Governance Domain
 
-**EDM – Evaluate, Direct and Monitor**
+**EDM - Evaluate, Direct and Monitor**
 
 The governance domain includes:
 - Ensured governance framework setting and maintenance.
@@ -23,20 +23,20 @@ The governance domain includes:
 
 The four management domains are:
 
-- **APO – Align, Plan and Organize**
-- **BAI – Build, Acquire and Implement**
-- **DSS – Deliver, Service and Support**
-- **MEA – Monitor, Evaluate and Assess**
+- **APO - Align, Plan and Organize**
+- **BAI - Build, Acquire and Implement**
+- **DSS - Deliver, Service and Support**
+- **MEA - Monitor, Evaluate and Assess**
 
 These domains group management objectives according to their functions.
 
-## 2. APO01 – Managed I&T Management Framework
+## 2. APO01 - Managed I&T Management Framework
 
 APO01 focuses on establishing and maintaining a management framework for enterprise information and technology.
 
 The lecture introduces the process in relation to governance objectives, roles, and responsibilities.
 
-## 3. APO13 – Managed Security
+## 3. APO13 - Managed Security
 
 APO13 focuses on managing information security within the enterprise.
 

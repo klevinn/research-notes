@@ -1,4 +1,4 @@
-# Week 11 – Children & Media
+# Week 11 - Children & Media
 
 ## Overview
 

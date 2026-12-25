@@ -1,4 +1,4 @@
-# 09 – Cloud Security Products
+# 09 - Cloud Security Products
 
 **Original material:** `09_81005_Security Products.pdf`
 

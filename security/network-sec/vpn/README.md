@@ -1,4 +1,4 @@
-# 11 – Virtual Private Networks
+# 11 - Virtual Private Networks
 
 ## Overview
 
@@ -6,7 +6,7 @@ A Virtual Private Network (VPN) creates a private network connection through an 
 
 VPNs provide secure communication between locations or remote users without requiring a dedicated private physical network.
 
-## Part A – VPN Fundamentals
+## Part A - VPN Fundamentals
 
 ### 1. Conventional Private Networks
 
@@ -39,7 +39,7 @@ VPNs can be classified according to their architecture.
 
 VPNs can also be classified according to tunnelling methods and the OSI layers at which they operate.
 
-## Part B – IPsec
+## Part B - IPsec
 
 ### 4. IPsec
 

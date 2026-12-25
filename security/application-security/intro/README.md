@@ -1,4 +1,4 @@
-# Topic 01 – Introduction to Application Security
+# Topic 01 - Introduction to Application Security
 
 ## Overview
 

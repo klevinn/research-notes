@@ -8,12 +8,12 @@ The module focuses on methods, processes, tools and technologies used to identif
 
 The module covers four broad areas:
 
-1. **Overview of Data Security** – Goals, challenges, sources, types and organisation of data.
-2. **Data Governance** – Security policies, privacy, organisational roles, data classification, access control and the data lifecycle.
-3. **Data Security Methods and Processes** – Data leakage protection and digital rights management.
-4. **Machine Learning for Cybersecurity** – Machine learning capabilities, learning types and models in cybersecurity.
+1. **Overview of Data Security** - Goals, challenges, sources, types and organisation of data.
+2. **Data Governance** - Security policies, privacy, organisational roles, data classification, access control and the data lifecycle.
+3. **Data Security Methods and Processes** - Data leakage protection and digital rights management.
+4. **Machine Learning for Cybersecurity** - Machine learning capabilities, learning types and models in cybersecurity.
 
-## Project – Mirai
+## Project - Mirai
 
 The project proposal describes Mirai, a privacy-focused social media application.
 

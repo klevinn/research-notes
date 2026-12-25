@@ -1,4 +1,4 @@
-# T02 – Introduction to Data Visualization
+# T02 - Introduction to Data Visualization
 
 ## 1. Identifying Visualisations
 
@@ -54,9 +54,9 @@ The tutorial identifies seven visual variables:
 
 The tutorial describes three phases:
 
-1. **Sensing** – Selecting information to attend to while ignoring other information.
-2. **Organising** – Arranging the received information into a meaningful structure.
-3. **Reacting** – Interpreting the organised information using existing knowledge and experience.
+1. **Sensing** - Selecting information to attend to while ignoring other information.
+2. **Organising** - Arranging the received information into a meaningful structure.
+3. **Reacting** - Interpreting the organised information using existing knowledge and experience.
 
 ### Example: Visual Illusion
 

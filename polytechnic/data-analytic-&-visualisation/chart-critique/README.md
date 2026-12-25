@@ -1,4 +1,4 @@
-# T03 – Chart Critique
+# T03 - Chart Critique
 
 ## Overview
 

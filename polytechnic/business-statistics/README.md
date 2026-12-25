@@ -1,4 +1,4 @@
-# IT1561 – Business Statistics
+# IT1561 - Business Statistics
 
 This repository contains the available materials collected for the IT1561 Business Statistics module.
 

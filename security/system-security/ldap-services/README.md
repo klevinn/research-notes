@@ -1,4 +1,4 @@
-# 10 – LDAP Service
+# 10 - LDAP Service
 
 ## Overview
 
@@ -66,14 +66,14 @@ A DN must be unique within its DIT.
 LDAP attributes describe the information stored in directory entries.
 
 The lecture introduces common X.500 attribute types, including:
-- `CN` – Common Name.
-- `L` – Locality Name.
-- `ST` – State or Province.
-- `O` – Organisation.
-- `OU` – Organisational Unit.
-- `C` – Country.
-- `DC` – Domain Component.
-- `UID` – User ID.
+- `CN` - Common Name.
+- `L` - Locality Name.
+- `ST` - State or Province.
+- `O` - Organisation.
+- `OU` - Organisational Unit.
+- `C` - Country.
+- `DC` - Domain Component.
+- `UID` - User ID.
 
 Schemas define the available attribute types and object classes.
 

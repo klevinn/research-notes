@@ -1,4 +1,4 @@
-# 03 – Enterprise Security
+# 03 - Enterprise Security
 
 ## Overview
 

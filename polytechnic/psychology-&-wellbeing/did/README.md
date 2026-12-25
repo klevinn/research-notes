@@ -1,4 +1,4 @@
-# 03 – Dissociative Identity Disorder
+# 03 - Dissociative Identity Disorder
 
 ## Overview
 

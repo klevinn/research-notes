@@ -1,4 +1,4 @@
-# 14 – Database Administration and Security
+# 14 - Database Administration and Security
 
 ## Overview
 
@@ -37,7 +37,7 @@ The associated practical demonstrates granting and revoking privileges on a view
 
 ## Related Practical
 
-**Practical 15 – Database Administration and Security**
+**Practical 15 - Database Administration and Security**
 
 The practical uses SQL to:
 - Create a database view.

@@ -1,4 +1,4 @@
-# 01 – Introduction to Governance
+# 01 - Introduction to Governance
 
 ## Overview
 

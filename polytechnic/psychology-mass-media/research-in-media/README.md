@@ -1,4 +1,4 @@
-# Week 03 – Research in Media Psychology
+# Week 03 - Research in Media Psychology
 
 ## Overview
 

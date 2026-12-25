@@ -1,4 +1,4 @@
-# Topic 02 – Network Protocols and Communications
+# Topic 02 - Network Protocols and Communications
 
 ## 1. Communication Rules
 

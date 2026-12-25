@@ -6,13 +6,13 @@ The module progresses from communicating ideas effectively to presenting oneself
 
 ## Topics Covered
 
-1. **Pitching Your Ideas** – Planning, structuring and delivering pitches to communicate ideas and gain stakeholder support.
-2. **Email Etiquette & Writing** – Understanding workplace email conventions and writing effective professional emails.
-3. **Cover Letter & Resume** – Preparing application documents that communicate skills, experience and suitability for a role.
-4. **Creating Your Digital Portfolio** – Selecting, organising and presenting work to demonstrate capabilities and achievements.
-5. **Performing at Interviews** – Preparing for and participating in job interviews.
-6. **Projecting a Positive & Professional Image** – Developing professional appearance, communication, behaviour and business etiquette.
-7. **Building Your Online Brand** – Establishing and growing a professional identity through online platforms and content.
+1. **Pitching Your Ideas** - Planning, structuring and delivering pitches to communicate ideas and gain stakeholder support.
+2. **Email Etiquette & Writing** - Understanding workplace email conventions and writing effective professional emails.
+3. **Cover Letter & Resume** - Preparing application documents that communicate skills, experience and suitability for a role.
+4. **Creating Your Digital Portfolio** - Selecting, organising and presenting work to demonstrate capabilities and achievements.
+5. **Performing at Interviews** - Preparing for and participating in job interviews.
+6. **Projecting a Positive & Professional Image** - Developing professional appearance, communication, behaviour and business etiquette.
+7. **Building Your Online Brand** - Establishing and growing a professional identity through online platforms and content.
 
 ## Notes
 

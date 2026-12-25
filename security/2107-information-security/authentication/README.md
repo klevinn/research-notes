@@ -21,6 +21,8 @@ Password entropy is a way of describing uncertainty. A password policy should no
 
 Systems should store password verifiers using purpose-built password hashing functions with unique salts and appropriate work factors, rather than storing plaintext passwords or using a fast general-purpose hash alone.
 
+When a password is changed or a credential is suspected to be compromised, the system should invalidate the relevant sessions and require a fresh authentication. Password verification should use a rate limit for repeated guesses and a timing-safe comparison performed by the password library.
+
 ## Multi-factor authentication
 
 Authentication factors are commonly grouped into:
@@ -42,3 +44,16 @@ A stricter threshold generally reduces false matches but may increase false non-
 ## Challenge-response
 
 Challenge-response protocols use a fresh challenge to demonstrate knowledge of a secret without simply transmitting the secret itself. Challenges should be unpredictable and protocol messages must be bound to the intended session and context to prevent replay or reflection attacks.
+
+## Personal Research
+
+This section contains supplementary information researched independently to expand on the original course material.
+
+Current digital identity guidance distinguishes identity assurance, authenticator assurance and session management. It recommends offering phishing-resistant authentication at higher assurance levels and treating SMS or voice as less resistant to impersonation than passkeys or hardware-backed authenticators.
+
+For password storage, widely used recommendations favour Argon2id or, where unavailable, scrypt or bcrypt. The library should manage the salt and the algorithm settings should be tuned to the supported server hardware. Fast general-purpose hashes are unsuitable for password verification because they allow many guesses in parallel.
+
+### References
+
+- [NIST SP 800-63B, Digital Identity Guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
+- [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)

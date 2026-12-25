@@ -1,4 +1,4 @@
-# 07 – Cryptography in PKI
+# 07 - Cryptography in PKI
 
 ## Overview
 

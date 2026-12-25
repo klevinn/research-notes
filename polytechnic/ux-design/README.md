@@ -1,4 +1,4 @@
-# IT1565 – Principles of UX Design
+# IT1565 - Principles of UX Design
 
 This repository contains documentation and assessment notes for **IT1565 Principles of UX Design**, based on the available course archive.
 

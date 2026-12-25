@@ -1,4 +1,4 @@
-# 13 – Laws and Regulations
+# 13 - Laws and Regulations
 
 ## Overview
 

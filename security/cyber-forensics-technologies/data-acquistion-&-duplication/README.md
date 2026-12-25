@@ -1,4 +1,4 @@
-# 05 – Data Acquisition and Duplication Fundamentals
+# 05 - Data Acquisition and Duplication Fundamentals
 
 ## Overview
 

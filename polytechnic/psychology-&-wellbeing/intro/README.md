@@ -1,4 +1,4 @@
-# 01 – Introduction to Psychological Health
+# 01 - Introduction to Psychological Health
 
 ## Overview
 

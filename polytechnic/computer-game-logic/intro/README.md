@@ -1,4 +1,4 @@
-# Week 02 – Module Introduction
+# Week 02 - Module Introduction
 
 ## Overview
 

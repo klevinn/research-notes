@@ -1,4 +1,4 @@
-# 07 – Auto Scaling
+# 07 - Auto Scaling
 
 **Original material:** `07_81005_AutoScaling.pdf`
 

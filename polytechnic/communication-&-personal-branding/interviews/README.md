@@ -1,4 +1,4 @@
-# 04 – Creating Your Digital Portfolio
+# 04 - Creating Your Digital Portfolio
 
 ## Overview
 

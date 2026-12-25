@@ -1,4 +1,4 @@
-# 01 – Information Storage and Retrieval
+# 01 - Information Storage and Retrieval
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 09 – Pluggable Authentication Modules
+# 09 - Pluggable Authentication Modules
 
 ## Overview
 
@@ -47,19 +47,19 @@ The lecture also discusses the structure and format of PAM configuration entries
 
 PAM provides four main interfaces:
 
-### Authentication – `auth`
+### Authentication - `auth`
 
 Verifies the identity of a user.
 
-### Account – `account`
+### Account - `account`
 
 Determines whether an authenticated user is allowed to access a service.
 
-### Password – `password`
+### Password - `password`
 
 Handles password-related operations, including password changes.
 
-### Session – `session`
+### Session - `session`
 
 Manages activities associated with establishing and ending a user session.
 

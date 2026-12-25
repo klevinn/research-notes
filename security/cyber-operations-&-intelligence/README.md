@@ -1,10 +1,10 @@
 # Cyber Security Operations & Intelligence
 
-This repository contains materials and documentation for **IT3554 – Cyber Security Operations & Intelligence**.
+This repository contains materials and documentation for **IT3554 - Cyber Security Operations & Intelligence**.
 
 The root README focuses on the module's practical assignment.
 
-## Practical Assignment 1 – Graduate Employment Survey Dashboard
+## Practical Assignment 1 - Graduate Employment Survey Dashboard
 
 The assignment involved analysing Graduate Employment Survey data and creating dashboards to explore the career prospects of students pursuing Computer Science-related degrees at Singapore universities.
 
@@ -35,7 +35,7 @@ The assignment uses Graduate Employment Survey data from:
 
 The dataset contains employment and salary information collected approximately six months after graduates' final examinations.
 
-**Source:** [Graduate Employment Survey – data.gov.sg](https://beta.data.gov.sg/datasets/415/view)
+**Source:** [Graduate Employment Survey - data.gov.sg](https://beta.data.gov.sg/datasets/415/view)
 
 ### Selected Data Fields
 
@@ -46,8 +46,8 @@ The dataset contains employment and salary information collected approximately s
 | Degree | Compare outcomes across Computer Science-related degrees |
 | Overall Employment Rate | Measure graduates in full-time, part-time, temporary or freelance employment |
 | Full-Time Permanent Employment Rate | Measure graduates in permanent full-time employment |
-| Gross Monthly Salary – Mean | Compare average gross monthly salary |
-| Gross Monthly Salary – Median | Compare the middle value of gross monthly salary |
+| Gross Monthly Salary - Mean | Compare average gross monthly salary |
+| Gross Monthly Salary - Median | Compare the middle value of gross monthly salary |
 | 25th and 75th Percentiles | Understand the distribution of salary outcomes |
 
 The assignment uses both mean and median salary values to provide a more balanced comparison. The median is less affected by extreme values than the mean.
@@ -62,23 +62,23 @@ This is an assignment assumption rather than independently verified evidence abo
 
 The assignment contains four dashboards.
 
-### Dashboard 1 – Employment Rates
+### Dashboard 1 - Employment Rates
 
 Tracks the overall employment rate and full-time permanent employment rate of Computer Science-related degrees.
 
 The dashboard includes comparisons across degrees and trends over time.
 
-### Dashboard 2 – Gross Monthly Salary
+### Dashboard 2 - Gross Monthly Salary
 
 Compares gross monthly mean and median salaries across Computer Science-related degrees.
 
 The 25th and 75th percentiles provide additional context for understanding salary distributions.
 
-### Dashboard 3 – University Comparison
+### Dashboard 3 - University Comparison
 
 Provides a university-level comparison of employment and salary outcomes.
 
-### Dashboard 4 – Degree and University Analysis
+### Dashboard 4 - Degree and University Analysis
 
 Provides further comparisons to help examine the relationship between the selected degree, university and graduate outcomes.
 

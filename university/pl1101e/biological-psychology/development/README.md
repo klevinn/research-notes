@@ -33,9 +33,9 @@ Piaget's stages are presented as broad patterns of cognitive change:
 
 | Stage | Approximate age | Main features |
 |---|---:|---|
-| Sensorimotor | Birth–2 years | Learning through sensory experience and movement; object permanence develops |
-| Preoperational | 2–6 years | Symbolic thought develops; reasoning may be limited by egocentrism and difficulty with conservation |
-| Concrete operational | 6–12 years | More logical reasoning about concrete situations; conservation is understood |
+| Sensorimotor | Birth-2 years | Learning through sensory experience and movement; object permanence develops |
+| Preoperational | 2-6 years | Symbolic thought develops; reasoning may be limited by egocentrism and difficulty with conservation |
+| Concrete operational | 6-12 years | More logical reasoning about concrete situations; conservation is understood |
 | Formal operational | Around 12 years onward | Greater capacity for abstract reasoning and hypothesis testing |
 
 These stages are a theoretical framework, not a claim that every child develops identically or that all abilities change at once.

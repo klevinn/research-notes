@@ -1,4 +1,4 @@
-# Topic 08 – Basic Router Configuration
+# Topic 08 - Basic Router Configuration
 
 ## 1. Initial Router Configuration
 

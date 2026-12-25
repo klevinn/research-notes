@@ -1,4 +1,4 @@
-# 02 – Microsoft Windows Active Directory
+# 02 - Microsoft Windows Active Directory
 
 ## Overview
 

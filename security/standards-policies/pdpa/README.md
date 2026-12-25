@@ -1,4 +1,4 @@
-# 06 – Singapore Personal Data Protection Act (PDPA)
+# 06 - Singapore Personal Data Protection Act (PDPA)
 
 ## Overview
 

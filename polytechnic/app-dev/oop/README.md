@@ -1,4 +1,4 @@
-# Week 3 – Object-Oriented Programming
+# Week 3 - Object-Oriented Programming
 
 ## 1. Introduction to Objects
 

@@ -1,4 +1,4 @@
-# 02 – Requirements Analysis
+# 02 - Requirements Analysis
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 02.2 – Management Control Framework
+# 02.2 - Management Control Framework
 
 ## Overview
 

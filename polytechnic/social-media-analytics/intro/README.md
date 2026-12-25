@@ -1,4 +1,4 @@
-# 01 – Introduction to Social Media Analytics
+# 01 - Introduction to Social Media Analytics
 
 ## Overview
 

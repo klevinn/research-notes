@@ -1,4 +1,4 @@
-# 01 – Introduction to Database Systems
+# 01 - Introduction to Database Systems
 
 ## Overview
 

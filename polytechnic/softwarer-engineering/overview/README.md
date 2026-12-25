@@ -1,4 +1,4 @@
-# 01 – Software Engineering Overview
+# 01 - Software Engineering Overview
 
 ## Overview
 

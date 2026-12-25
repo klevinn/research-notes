@@ -1,4 +1,4 @@
-# Topic 05 – Network Layer
+# Topic 05 - Network Layer
 
 ## 1. Purpose of the Network Layer
 

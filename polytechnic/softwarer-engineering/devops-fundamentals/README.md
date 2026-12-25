@@ -1,4 +1,4 @@
-# 11 – DevOps Fundamentals
+# 11 - DevOps Fundamentals
 
 ## Overview
 

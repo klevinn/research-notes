@@ -1,4 +1,4 @@
-# DXX203 – Computer Game Logic
+# DXX203 - Computer Game Logic
 
 This repository contains learning notes and selected documentation for **DXX203 Computer Game Logic**, based on materials from Nanyang Polytechnic's Diploma in Game Development & Technology.
 

@@ -1,4 +1,4 @@
-# 08 – SELinux
+# 08 - SELinux
 
 ## Overview
 
@@ -10,15 +10,15 @@ This topic builds on traditional Linux file permissions and introduces additiona
 
 Every file in a Linux filesystem has basic permission attributes:
 
-- `r` – Read.
-- `w` – Write.
-- `x` – Execute or directory access.
+- `r` - Read.
+- `w` - Write.
+- `x` - Execute or directory access.
 
 Permissions are organised into three categories:
 
-- `u` – User owner.
-- `g` – Group owner.
-- `o` – Others.
+- `u` - User owner.
+- `g` - Group owner.
+- `o` - Others.
 
 An example is:
 

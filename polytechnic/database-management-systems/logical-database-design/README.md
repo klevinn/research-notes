@@ -1,4 +1,4 @@
-# 05–06 – Logical Database Design
+# 05-06 - Logical Database Design
 
 ## Overview
 

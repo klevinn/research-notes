@@ -1,4 +1,4 @@
-# IT1564 – Data Analysis & Visualisation
+# IT1564 - Data Analysis & Visualisation
 
 This repository contains learning materials, tutorial exercises, practical datasets, and Tableau workbooks from the IT1564 Data Analysis & Visualisation module.
 

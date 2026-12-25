@@ -1,4 +1,4 @@
-# 02.4a – Evidence Collection and Evaluation I
+# 02.4a - Evidence Collection and Evaluation I
 
 ## Overview
 
@@ -39,7 +39,7 @@ Evidence must be evaluated to determine whether it is suitable for supporting au
 
 Auditors use a combination of software tools, concurrent auditing techniques and information-gathering methods to collect evidence about system operations.
 
-# 02.4b – Evidence Collection and Evaluation II
+## 02.4b - Evidence Collection and Evaluation II
 
 ## Overview
 

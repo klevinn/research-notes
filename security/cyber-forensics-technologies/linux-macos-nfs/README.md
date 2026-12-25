@@ -1,4 +1,4 @@
-# 04 – Linux, macOS and Network File Systems
+# 04 - Linux, macOS and Network File Systems
 
 ## Overview
 

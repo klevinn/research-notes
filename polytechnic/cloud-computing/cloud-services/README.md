@@ -1,4 +1,4 @@
-# 01 – Alibaba Cloud Services Overview
+# 01 - Alibaba Cloud Services Overview
 
 **Original material:** `01_81002_services review.pdf`
 

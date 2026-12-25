@@ -1,4 +1,4 @@
-# 01 – Need for Information Security
+# 01 - Need for Information Security
 
 **Original material:** `IT2554 Topic01 - Copy.pdf`
 

@@ -1,4 +1,4 @@
-# 10 – AI Ethics and Governance 2
+# 10 - AI Ethics and Governance 2
 
 ## Overview
 

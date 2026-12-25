@@ -1,4 +1,4 @@
-# 02 – Cryptographic Concepts and Techniques
+# 02 - Cryptographic Concepts and Techniques
 
 ## Overview
 

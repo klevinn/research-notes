@@ -1,4 +1,4 @@
-# 06 – Agile Software Development: Scrum
+# 06 - Agile Software Development: Scrum
 
 ## Overview
 
@@ -50,7 +50,7 @@ Velocity describes the amount of work a team completes during a Sprint and can h
 
 ## Related Practical and Tutorials
 
-- **Practical 05 – Scrum:** Scrum Master responsibilities and Scrum role allocation.
-- **Practical 06 – Estimate Story Points:** Planning Poker and team estimation.
-- **Tutorial – The Scrum Team:** Roles, responsibilities and working software.
-- **Tutorial – Estimate Delivery Date and Cost:** Using Sprint count, velocity and cost to estimate project delivery.
+- **Practical 05 - Scrum:** Scrum Master responsibilities and Scrum role allocation.
+- **Practical 06 - Estimate Story Points:** Planning Poker and team estimation.
+- **Tutorial - The Scrum Team:** Roles, responsibilities and working software.
+- **Tutorial - Estimate Delivery Date and Cost:** Using Sprint count, velocity and cost to estimate project delivery.

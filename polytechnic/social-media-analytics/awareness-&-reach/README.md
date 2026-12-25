@@ -1,4 +1,4 @@
-# 04 – Awareness and Reach
+# 04 - Awareness and Reach
 
 ## Overview
 

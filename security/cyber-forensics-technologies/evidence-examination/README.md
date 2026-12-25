@@ -1,4 +1,4 @@
-# 07 – Evidence Examination and File Recovery
+# 07 - Evidence Examination and File Recovery
 
 ## Overview
 

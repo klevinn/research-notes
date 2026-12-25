@@ -1,4 +1,4 @@
-# 08 – Community Resources and Wellbeing
+# 08 - Community Resources and Wellbeing
 
 ## Overview
 

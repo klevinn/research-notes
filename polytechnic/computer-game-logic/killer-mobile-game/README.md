@@ -1,4 +1,4 @@
-# Week 15 – How to Build That Killer Mobile Game
+# Week 15 - How to Build That Killer Mobile Game
 
 ## Overview
 

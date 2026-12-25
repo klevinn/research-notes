@@ -6,26 +6,26 @@ The module introduces cryptographic concepts and techniques used to protect info
 
 ## Topics Covered
 
-1. **Need for Information Security** – Security requirements, security approaches, principles and types of attacks.
-2. **Cryptographic Concepts and Techniques** – Cryptology, classical ciphers, key sizes, cryptographic attacks and key exchange.
-3. **Symmetric Algorithms** – Symmetric encryption, stream and block ciphers, encryption modes, DES and other algorithms.
-4. **Asymmetric Algorithms** – Public key cryptography, RSA, key pairs and the differences between symmetric and asymmetric encryption.
-5. **Hash Functions** – Message digests, hash requirements, collisions, MAC and HMAC.
-6. **Digital Signatures** – Signature creation, verification, authentication, integrity and non-repudiation.
-7. **Cryptography in PKI** – Digital certificates, Certificate Authorities, Registration Authorities, certificate validation and revocation.
-8. **Applications of Cryptography** – Password protection, SSL/TLS and blockchain.
+1. **Need for Information Security** - Security requirements, security approaches, principles and types of attacks.
+2. **Cryptographic Concepts and Techniques** - Cryptology, classical ciphers, key sizes, cryptographic attacks and key exchange.
+3. **Symmetric Algorithms** - Symmetric encryption, stream and block ciphers, encryption modes, DES and other algorithms.
+4. **Asymmetric Algorithms** - Public key cryptography, RSA, key pairs and the differences between symmetric and asymmetric encryption.
+5. **Hash Functions** - Message digests, hash requirements, collisions, MAC and HMAC.
+6. **Digital Signatures** - Signature creation, verification, authentication, integrity and non-repudiation.
+7. **Cryptography in PKI** - Digital certificates, Certificate Authorities, Registration Authorities, certificate validation and revocation.
+8. **Applications of Cryptography** - Password protection, SSL/TLS and blockchain.
 
 ## Practical Exercises
 
 The practical exercises apply cryptographic concepts through software tools and Python implementations.
 
-- Practical 1 – Internet Attacks
-- Practical 2 – CrypTool and Caesar Cipher
-- Practical 3 – PyCryptodome and AES
-- Practical 4 – RSA
-- Practical 5 – Hash and MAC
-- Practical 6 – Digital Signature
-- Practical 7 – Cryptography in PKI
+- Practical 1 - Internet Attacks
+- Practical 2 - CrypTool and Caesar Cipher
+- Practical 3 - PyCryptodome and AES
+- Practical 4 - RSA
+- Practical 5 - Hash and MAC
+- Practical 6 - Digital Signature
+- Practical 7 - Cryptography in PKI
 
 ## Tutorials
 

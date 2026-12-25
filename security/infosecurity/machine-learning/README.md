@@ -1,4 +1,4 @@
-# 09 – Machine Learning for Cybersecurity
+# 09 - Machine Learning for Cybersecurity
 
 ## Overview
 
@@ -6,7 +6,7 @@ This topic introduces the use of artificial intelligence and machine learning in
 
 It explores how machine learning can improve cybersecurity work and processes, and how different learning types and models relate to cybersecurity use cases.
 
-## Part 1 – Machine Learning for Cybersecurity
+## Part 1 - Machine Learning for Cybersecurity
 
 ### 1. AI in Cybersecurity
 
@@ -20,7 +20,7 @@ The slides introduce the relationship between machine learning and cybersecurity
 
 The focus is on understanding how AI capabilities can be applied to security-related problems.
 
-## Part 2 – Machine Learning Types and Models
+## Part 2 - Machine Learning Types and Models
 
 ### 3. Learning Types
 

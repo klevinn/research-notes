@@ -1,4 +1,4 @@
-# 12 – Compliance Management
+# 12 - Compliance Management
 
 ## Overview
 

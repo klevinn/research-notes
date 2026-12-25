@@ -1,4 +1,4 @@
-# 09 – Intrusion Detection and Prevention
+# 09 - Intrusion Detection and Prevention
 
 ## Overview
 

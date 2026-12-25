@@ -1,6 +1,6 @@
 # Cyber Forensics Process
 
-A summary of the digital forensics investigation process covered in **Nanyang Polytechnic's IT3563 – Cyber Forensics Process** module.
+A summary of the digital forensics investigation process covered in **Nanyang Polytechnic's IT3563 - Cyber Forensics Process** module.
 
 This section documents the investigation workflow, tools, evidence-handling practices, examination techniques, and lessons from a practical assignment completed in 2023. It is intended as both a personal learning reference and a demonstration of foundational digital forensics knowledge.
 
@@ -38,7 +38,7 @@ Activities included:
 - Packaging and transporting evidence appropriately.
 - Maintaining examiner notes and chain-of-custody documentation.
 
-**Key concept — Chain of Custody**
+**Key concept - Chain of Custody**
 
 A chronological record of who handled the evidence, when it was handled, and what happened to it. This helps establish accountability and support the integrity of evidence throughout an investigation.
 
@@ -52,11 +52,11 @@ The assignment used:
 
 The acquisition and verification hashes were compared to check whether the resulting forensic images matched the recorded acquisition values.
 
-**Key concept — Forensic Imaging**
+**Key concept - Forensic Imaging**
 
 A forensic image is a copy of digital storage media created for examination. Working from an acquired image helps avoid unnecessary interaction with the original evidence.
 
-**Key concept — Hash Verification**
+**Key concept - Hash Verification**
 
 A hash function generates a fixed-length value from data. Matching hash values provide evidence that the compared data has not changed between the hashing operations. A matching hash is an integrity check, not proof that the original evidence was authentic or that the evidence proves a particular person's actions.
 
@@ -162,7 +162,7 @@ Topics to revisit and develop beyond the original coursework:
 
 ## References and Source
 
-- Nanyang Polytechnic — IT3563 Cyber Forensics Process.
+- Nanyang Polytechnic - IT3563 Cyber Forensics Process.
 - Original coursework tools: Tableau TD3 Forensic Imager V2 and EnCase V7.12.01.18.
 
 *This README summarises the practical assignment and should be read as a record of coursework and learning. Further research is needed before treating any procedure as current professional best practice.*

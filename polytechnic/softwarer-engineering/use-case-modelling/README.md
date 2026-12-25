@@ -1,4 +1,4 @@
-# 03 – Use Case Modelling
+# 03 - Use Case Modelling
 
 ## Overview
 
@@ -37,6 +37,6 @@ A Use Case Diagram provides an overview of system functionality. Detailed requir
 
 ## Related Practical
 
-**Practical 02 – Use Case Modelling**
+**Practical 02 - Use Case Modelling**
 
 The practical uses a Student Attendance System case study to identify actors and use cases, construct a Use Case Diagram and identify non-functional requirements.

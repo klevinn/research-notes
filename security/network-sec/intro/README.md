@@ -1,4 +1,4 @@
-# 01 – Introduction to Network Security
+# 01 - Introduction to Network Security
 
 ## Overview
 

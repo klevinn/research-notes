@@ -1,4 +1,4 @@
-# 10 – Trees
+# 10 - Trees
 
 ## Overview
 

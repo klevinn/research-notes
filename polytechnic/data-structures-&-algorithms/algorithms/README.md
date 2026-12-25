@@ -1,4 +1,4 @@
-# 02 – Algorithms
+# 02 - Algorithms
 
 ## Overview
 

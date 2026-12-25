@@ -1,4 +1,4 @@
-# 06 – Stress and Coping
+# 06 - Stress and Coping
 
 ## Overview
 

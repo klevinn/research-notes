@@ -1,4 +1,4 @@
-# 06 – Projecting a Positive & Professional Image
+# 06 - Projecting a Positive & Professional Image
 
 ## Overview
 

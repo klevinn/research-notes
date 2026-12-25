@@ -4,7 +4,7 @@ This repository contains lecture notes, tutorial exercises, assignment materials
 
 The module explores how organisations govern enterprise IT, manage risks, optimise resources, and maintain compliance with relevant laws, regulations, and standards.
 
-## Assignment 1 – Governance, Risk and Compliance Analysis
+## Assignment 1 - Governance, Risk and Compliance Analysis
 
 The individual assignment requires an analysis of an organisation's Governance, Risk and Compliance practices using its annual report and other relevant information.
 

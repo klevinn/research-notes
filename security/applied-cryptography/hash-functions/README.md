@@ -1,4 +1,4 @@
-# 05 – Hash Functions
+# 05 - Hash Functions
 
 ## Overview
 

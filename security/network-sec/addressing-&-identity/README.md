@@ -1,10 +1,10 @@
-# 04 – Addressing and Identity Management
+# 04 - Addressing and Identity Management
 
 ## Overview
 
 This topic combines address security and identity management, covering how network devices obtain addressing information and how users are identified and authorised.
 
-## Part A – Address Security
+## Part A - Address Security
 
 ### 1. DHCP
 
@@ -32,7 +32,7 @@ A rogue DHCP server may provide incorrect network configuration information to c
 
 DHCP starvation is another threat involving the exhaustion of available DHCP addresses.
 
-## Part B – Identity Management
+## Part B - Identity Management
 
 ### 4. Identity Management
 

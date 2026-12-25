@@ -1,4 +1,4 @@
-# 17 – Emerging Database Technologies
+# 17 - Emerging Database Technologies
 
 ## Overview
 

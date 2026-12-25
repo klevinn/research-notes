@@ -1,4 +1,4 @@
-# T05 – Data Types and Preparation
+# T05 - Data Types and Preparation
 
 ## 1. Data Classification
 

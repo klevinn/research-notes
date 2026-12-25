@@ -1,4 +1,4 @@
-# 04a – Policies and Procedures I
+# 04a - Policies and Procedures I
 
 ## Overview
 
@@ -48,7 +48,7 @@ Policies should be reviewed when organisational objectives, structures, systems 
 
 Policies provide formal direction for information security and help ensure that organisational expectations are communicated and consistently applied.
 
-# 04b – Policies and Procedures II
+## 04b - Policies and Procedures II
 
 ## Overview
 
@@ -84,7 +84,7 @@ Compliance is important because security policies rely on users following the re
 
 An organisation's overall information security policy establishes the general framework, while more specific policies address particular technologies and areas of use.
 
-# 04c – Policies and Procedures III
+## 04c - Policies and Procedures III
 
 ## Overview
 

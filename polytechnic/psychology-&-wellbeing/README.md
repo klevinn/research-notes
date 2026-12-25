@@ -4,7 +4,7 @@ This repository contains lecture notes, learning activities, assignment material
 
 The module explores psychological health, common psychological disorders, stress, coping strategies, and the support systems available to individuals experiencing psychological difficulties.
 
-## Individual Assignment – DASS 21
+## Individual Assignment - DASS 21
 
 The first individual assignment focuses on self-reflection using the Depression, Anxiety and Stress Scale (DASS-21).
 
@@ -29,6 +29,6 @@ The assignment is worth 40 marks and contributes 40% towards the module assessme
 
 ## Notes
 
-The materials are based on the supplied HSX304 course content from 2022–2023. Psychological terminology, diagnostic classifications, and community resources may have changed since the original lectures.
+The materials are based on the supplied HSX304 course content from 2022-2023. Psychological terminology, diagnostic classifications, and community resources may have changed since the original lectures.
 
 These notes are intended for educational purposes and are not a substitute for professional assessment or treatment.

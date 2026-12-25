@@ -1,4 +1,4 @@
-# 05 – Access Control
+# 05 - Access Control
 
 ## Overview
 
@@ -18,8 +18,8 @@ It is an important part of protecting organisational data from unauthorised acce
 
 The slides introduce three stages:
 
-1. **Identification** – A user claims an identity.
-2. **Authentication** – The claimed identity is verified.
-3. **Authorisation** – The system determines what the authenticated user is allowed to access or do.
+1. **Identification** - A user claims an identity.
+2. **Authentication** - The claimed identity is verified.
+3. **Authorisation** - The system determines what the authenticated user is allowed to access or do.
 
 These stages work together to ensure that access is appropriately controlled.

@@ -1,4 +1,4 @@
-# 06 – Data Acquisition from Devices and Networks
+# 06 - Data Acquisition from Devices and Networks
 
 ## Overview
 

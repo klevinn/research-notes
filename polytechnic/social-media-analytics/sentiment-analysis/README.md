@@ -1,4 +1,4 @@
-# 08 – Sentiment Analysis
+# 08 - Sentiment Analysis
 
 ## Overview
 

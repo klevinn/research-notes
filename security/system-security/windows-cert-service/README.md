@@ -1,4 +1,4 @@
-# 06 – Deploying and Managing Windows Certificate Services
+# 06 - Deploying and Managing Windows Certificate Services
 
 ## Overview
 

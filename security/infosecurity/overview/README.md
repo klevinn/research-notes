@@ -1,4 +1,4 @@
-# 01 – Overview of Data Security
+# 01 - Overview of Data Security
 
 ## Overview
 
@@ -6,7 +6,7 @@ This topic introduces the fundamentals of data security, including its goals, ch
 
 It establishes the foundation for understanding how information can be protected throughout its use and lifecycle.
 
-## Part 1 – Goals and Challenges of Data Security
+## Part 1 - Goals and Challenges of Data Security
 
 The first lecture focuses on the goals and challenges of data security.
 
@@ -22,7 +22,7 @@ The lecture examines challenges that organisations face when protecting data.
 
 It considers the different categories of challenges and their potential results or costs.
 
-## Part 2 – Data Sources, Types and Organisation
+## Part 2 - Data Sources, Types and Organisation
 
 The second lecture focuses on digital data.
 

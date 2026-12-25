@@ -72,11 +72,11 @@ The lecture discusses two forms of authority:
 An investigator obtains explicit authorisation from the appropriate authority to search for and seize specified evidence.
 
 The lecture highlights the importance of defining the scope of a warrant, including:
-- Period – when the search may occur.
-- Locations – where the search may take place.
-- Items – what may be searched for or seized.
-- Personnel – who is authorised.
-- Scope – how the search may be conducted.
+- Period - when the search may occur.
+- Locations - where the search may take place.
+- Items - what may be searched for or seized.
+- Personnel - who is authorised.
+- Scope - how the search may be conducted.
 
 **Warrantless search**
 

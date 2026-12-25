@@ -1,4 +1,4 @@
-# Topic 04b – Web API Security 2
+# Topic 04b - Web API Security 2
 
 ## Overview
 
@@ -6,7 +6,7 @@ This lecture introduces the OWASP API Security Top 10 2019 and discusses securit
 
 APIs expose application functionality and data through defined interfaces. Their security therefore depends on appropriate authentication, authorisation, input handling and monitoring.
 
-## OWASP API Security Top 10 – 2019
+## OWASP API Security Top 10 - 2019
 
 | Category | Vulnerability |
 |---|---|
@@ -21,7 +21,7 @@ APIs expose application functionality and data through defined interfaces. Their
 | API9 | Improper Assets Management |
 | API10 | Insufficient Logging & Monitoring |
 
-## API1 – Broken Object Level Authorization
+## API1 - Broken Object Level Authorization
 
 This vulnerability occurs when an attacker can access another user's resource by manipulating an identifier in an API request.
 
@@ -36,7 +36,7 @@ The lecture relates this to insecure direct object reference (IDOR).
 
 Non-guessable IDs do not replace proper authorisation checks.
 
-## API2 – Broken User Authentication
+## API2 - Broken User Authentication
 
 Broken user authentication occurs when API authentication is implemented poorly, allowing attackers to assume another user's identity.
 
@@ -53,7 +53,7 @@ The lecture recommends:
 - Applying rate limits to authentication.
 - Implementing account lockout policies and weak-password checks.
 
-## API3 – Excessive Data Exposure
+## API3 - Excessive Data Exposure
 
 This occurs when an API exposes more data than the client legitimately needs and relies on the client to filter the response.
 

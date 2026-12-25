@@ -1,4 +1,4 @@
-# 07 – Text Preprocessing
+# 07 - Text Preprocessing
 
 ## Overview
 

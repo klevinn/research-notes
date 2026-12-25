@@ -1,4 +1,4 @@
-# T1 – Research on Business Aspect
+# T1 - Research on Business Aspect
 
 ## Overview
 

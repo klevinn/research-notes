@@ -1,4 +1,4 @@
-# Week 02 – Introduction
+# Week 02 - Introduction
 
 ## Overview
 

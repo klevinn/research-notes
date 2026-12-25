@@ -1,4 +1,4 @@
-# Week 9 – Project Proposal Presentation
+# Week 9 - Project Proposal Presentation
 
 ## 1. Proposal Presentation
 

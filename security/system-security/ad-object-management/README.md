@@ -1,4 +1,4 @@
-# 03 – Active Directory Object Management
+# 03 - Active Directory Object Management
 
 ## Overview
 
@@ -45,8 +45,8 @@ ADUC is a graphical management tool used to:
 ## 4. User Object Attributes
 
 The lecture introduces mandatory attributes, including:
-- `cn` – Common Name.
-- `sAMAccountName` – Security Account Manager account name.
+- `cn` - Common Name.
+- `sAMAccountName` - Security Account Manager account name.
 
 These attributes help identify and manage user objects.
 

@@ -1,4 +1,4 @@
-# 07 – Building Your Online Brand
+# 07 - Building Your Online Brand
 
 ## Overview
 

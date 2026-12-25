@@ -1,4 +1,4 @@
-# 03 – Respect & Responsible Behaviour
+# 03 - Respect & Responsible Behaviour
 
 **Original material:** `3. Respect & Responsible Behaviour_Learners.pdf`
 

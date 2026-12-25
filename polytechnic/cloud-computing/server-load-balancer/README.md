@@ -1,4 +1,4 @@
-# 04 – Server Load Balancer (SLB)
+# 04 - Server Load Balancer (SLB)
 
 **Original material:** `04_81002_SLB.pdf`
 

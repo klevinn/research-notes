@@ -1,4 +1,4 @@
-# Week 5 – Inheritance and Customer Management
+# Week 5 - Inheritance and Customer Management
 
 ## 1. Inheritance
 

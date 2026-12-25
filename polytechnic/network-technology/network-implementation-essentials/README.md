@@ -1,4 +1,4 @@
-# Topic 10 – Network Implementation Essentials
+# Topic 10 - Network Implementation Essentials
 
 ## 1. Small Network Topologies
 

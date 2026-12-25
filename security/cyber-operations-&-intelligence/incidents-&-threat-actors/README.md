@@ -156,7 +156,7 @@ The lecture introduces four types of intelligence:
 
 | Type | Focus |
 |---|---|
-| Tactical | Attacker methodologies, tools and tactics – how they operate |
+| Tactical | Attacker methodologies, tools and tactics - how they operate |
 | Operational | Details of specific incoming attacks and what attackers are using |
 | Technical | Indicators associated with specific malware or threats |
 | Strategic | High-level changes in risks and threats to inform leadership decisions |

@@ -6,7 +6,7 @@ The module focuses on the technologies and methods used to acquire, examine, and
 
 ## Practical Assessments
 
-### Practical Test 1 – Data Acquisition and Examination
+### Practical Test 1 - Data Acquisition and Examination
 
 The supplied practical test is an individual, closed-book assessment worth 30%.
 

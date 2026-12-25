@@ -1,4 +1,4 @@
-# 02 – Entity-Relationship Modelling
+# 02 - Entity-Relationship Modelling
 
 ## Overview
 

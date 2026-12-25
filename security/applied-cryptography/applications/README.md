@@ -1,4 +1,4 @@
-# 08 – Applications of Cryptography
+# 08 - Applications of Cryptography
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 02 – Framework for Governance of Enterprise IT
+# 02 - Framework for Governance of Enterprise IT
 
 ## Overview
 

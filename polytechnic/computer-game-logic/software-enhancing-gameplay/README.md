@@ -1,4 +1,4 @@
-# Week 08 – Software Enhancing Gameplay 1
+# Week 08 - Software Enhancing Gameplay 1
 
 ## Overview
 
@@ -12,14 +12,14 @@ The supplied lecture is the first part of the software-enhancing-gameplay sequen
 
 It is followed by:
 
-- Week 11 – Software Enhancing Gameplay 2
-- Week 13 – Software Enhancing Gameplay 3
+- Week 11 - Software Enhancing Gameplay 2
+- Week 13 - Software Enhancing Gameplay 3
 
 ## Key Takeaway
 
 Software is one of the ways game experiences can be enhanced, complementing the hardware-related topics covered elsewhere in the module.
 
-# Week 11 – Software Enhancing Gameplay 2
+## Week 11 - Software Enhancing Gameplay 2
 
 ## Overview
 
@@ -35,7 +35,7 @@ The supplied lecture title identifies the focus as software enhancements to game
 
 This lecture follows Week 08 and precedes Week 13 in the supplied materials.
 
-# Week 13 – Software Enhancing Gameplay 3
+## Week 13 - Software Enhancing Gameplay 3
 
 ## Overview
 

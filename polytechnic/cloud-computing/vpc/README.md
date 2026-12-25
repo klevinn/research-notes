@@ -1,4 +1,4 @@
-# 03 – Virtual Private Cloud (VPC)
+# 03 - Virtual Private Cloud (VPC)
 
 **Original material:** `03_81002_VPC.pdf`
 

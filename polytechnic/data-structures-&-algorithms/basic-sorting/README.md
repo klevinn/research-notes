@@ -1,4 +1,4 @@
-# 04 – Basic Sorting
+# 04 - Basic Sorting
 
 ## Overview
 

@@ -8,16 +8,16 @@ It progresses from basic programming concepts to searching, sorting, recursion a
 
 ## Topics Covered
 
-1. **Python Overview** – Python types, operators, functions and control flow.
-2. **Algorithms** – Algorithm fundamentals and problem-solving approaches.
-3. **Searching** – Sequential search and binary search.
-4. **Basic Sorting** – Bubble sort, selection sort and insertion sort.
-5. **Recursion** – Recursive functions, call trees and the runtime stack.
-6. **Advanced Sorting** – Merge sort and quick sort.
-8. **Stacks** – Stack ADT, implementation and expression evaluation.
-9. **Queues** – Queue ADT, implementation and circular arrays.
-10. **Trees** – Tree terminology, binary trees, traversals and binary search trees.
-11. **Linked Lists** – Linked structures, nodes and linked list operations.
+1. **Python Overview** - Python types, operators, functions and control flow.
+2. **Algorithms** - Algorithm fundamentals and problem-solving approaches.
+3. **Searching** - Sequential search and binary search.
+4. **Basic Sorting** - Bubble sort, selection sort and insertion sort.
+5. **Recursion** - Recursive functions, call trees and the runtime stack.
+6. **Advanced Sorting** - Merge sort and quick sort.
+8. **Stacks** - Stack ADT, implementation and expression evaluation.
+9. **Queues** - Queue ADT, implementation and circular arrays.
+10. **Trees** - Tree terminology, binary trees, traversals and binary search trees.
+11. **Linked Lists** - Linked structures, nodes and linked list operations.
 
 ## Practical Exercises
 

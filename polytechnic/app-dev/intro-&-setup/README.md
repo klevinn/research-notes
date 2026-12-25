@@ -1,4 +1,4 @@
-# Week 1 – Project Introduction and Flask Setup
+# Week 1 - Project Introduction and Flask Setup
 
 ## 1. Introduction to Software Projects
 

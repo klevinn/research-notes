@@ -1,4 +1,4 @@
-# 06 – Resource Optimisation
+# 06 - Resource Optimisation
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 06 – Advanced Sorting
+# 06 - Advanced Sorting
 
 ## Overview
 

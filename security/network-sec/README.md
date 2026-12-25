@@ -8,15 +8,15 @@ The module focuses on securing computer networks through network monitoring, acc
 
 The individual practical assignment contributes 30% towards the final module score and consists of two tasks.
 
-### Task 1 – Secured Network Infrastructure (20 marks)
+### Task 1 - Secured Network Infrastructure (20 marks)
 
 Design and implement a secured network infrastructure using Cisco Packet Tracer.
 
 The scenario involves SS Capital, an online financial services company with three locations:
 
-- **Headquarters – Raffles Place:** HR, Finance, and Management departments, with web and online portal servers.
-- **Branch Office – Changi Business Park:** IT department, RADIUS server, and NTP server.
-- **Satellite Office – Jurong West:** Mobile agents accessing organisational IT services.
+- **Headquarters - Raffles Place:** HR, Finance, and Management departments, with web and online portal servers.
+- **Branch Office - Changi Business Park:** IT department, RADIUS server, and NTP server.
+- **Satellite Office - Jurong West:** Mobile agents accessing organisational IT services.
 
 The network design must address requirements such as:
 
@@ -30,7 +30,7 @@ The network design must address requirements such as:
 - Switch port security.
 - Internet connectivity through the ISP.
 
-### Task 2 – Technical Report (10 marks)
+### Task 2 - Technical Report (10 marks)
 
 Prepare a detailed report documenting the network design and implementation.
 

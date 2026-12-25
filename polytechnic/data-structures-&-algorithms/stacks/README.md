@@ -1,4 +1,4 @@
-# 08 – Stacks
+# 08 - Stacks
 
 ## Overview
 

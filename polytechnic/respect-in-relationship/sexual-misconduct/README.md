@@ -1,4 +1,4 @@
-# 04 – Sexual Misconduct
+# 04 - Sexual Misconduct
 
 **Original material:** `4. Sexual Misconduct.pdf`
 
@@ -18,12 +18,12 @@ It also highlights that sexual misconduct is not limited to physical contact.
 
 The lecture covers several forms of sexual misconduct:
 
-- **Voyeurism** – Unlawful intrusion into another person's privacy through observation or recording of private acts.
-- **Flashing / Exhibitionism** – Inappropriate exposure of genitals to others. The lecture also discusses cyber flashing.
-- **Stalking** – Repeated behaviour that may cause a person to feel harassed, alarmed or distressed.
-- **Outrage of Modesty / Molestation** – Unwanted physical contact or the use of force in circumstances described by the lecture.
-- **Sexual Harassment** – Unwelcome sexual advances or other inappropriate sexual behaviour, including non-physical forms.
-- **Sexual Assault** – The lecture introduces offences including rape and sexual assault by penetration.
+- **Voyeurism** - Unlawful intrusion into another person's privacy through observation or recording of private acts.
+- **Flashing / Exhibitionism** - Inappropriate exposure of genitals to others. The lecture also discusses cyber flashing.
+- **Stalking** - Repeated behaviour that may cause a person to feel harassed, alarmed or distressed.
+- **Outrage of Modesty / Molestation** - Unwanted physical contact or the use of force in circumstances described by the lecture.
+- **Sexual Harassment** - Unwelcome sexual advances or other inappropriate sexual behaviour, including non-physical forms.
+- **Sexual Assault** - The lecture introduces offences including rape and sexual assault by penetration.
 
 ### 3. Prevention and Awareness
 

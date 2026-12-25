@@ -1,4 +1,4 @@
-# 05 – Securing Active Directory Domain Services
+# 05 - Securing Active Directory Domain Services
 
 ## Overview
 

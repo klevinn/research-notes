@@ -1,4 +1,4 @@
-# 05a – Information Security Standards I
+# 05a - Information Security Standards I
 
 ## Overview
 
@@ -38,7 +38,7 @@ The supplied reference document is the 2005 edition.
 
 Information security standards provide a structured reference for organisations developing and maintaining security management practices.
 
-# 05b – Information Security Standards II
+## 05b - Information Security Standards II
 
 ## Overview
 

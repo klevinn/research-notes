@@ -1,4 +1,4 @@
-# Week 16 – Media Genres and Their Impact on Audiences
+# Week 16 - Media Genres and Their Impact on Audiences
 
 ## Overview
 

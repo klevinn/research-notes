@@ -1,4 +1,4 @@
-# 02 – Physical Storage and Disk Structures
+# 02 - Physical Storage and Disk Structures
 
 ## Overview
 

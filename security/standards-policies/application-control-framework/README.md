@@ -1,4 +1,4 @@
-# 02.3a – Application Control Framework I
+# 02.3a - Application Control Framework I
 
 ## Overview
 
@@ -42,7 +42,7 @@ The topic considers the importance of controlling the input process and maintain
 
 Application controls operate across different parts of an information system. Boundary and input controls are important for ensuring that access and data entering the system are properly controlled.
 
-# 02.3b – Application Control Framework II
+## 02.3b - Application Control Framework II
 
 ## Overview
 

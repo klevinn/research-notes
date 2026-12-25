@@ -1,4 +1,4 @@
-# 05 – OSPF and Routing Security
+# 05 - OSPF and Routing Security
 
 ## Overview
 

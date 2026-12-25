@@ -1,4 +1,4 @@
-# Topic 03 – Physical Layer
+# Topic 03 - Physical Layer
 
 ## 1. Purpose of the Physical Layer
 

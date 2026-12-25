@@ -1,4 +1,4 @@
-# 08 – Physical Database Design
+# 08 - Physical Database Design
 
 ## Overview
 

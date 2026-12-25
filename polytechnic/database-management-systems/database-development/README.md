@@ -1,4 +1,4 @@
-# 17B – Overview of Database Development
+# 17B - Overview of Database Development
 
 ## Overview
 

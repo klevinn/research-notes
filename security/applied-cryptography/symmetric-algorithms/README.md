@@ -1,4 +1,4 @@
-# 03 – Symmetric Algorithms
+# 03 - Symmetric Algorithms
 
 ## Overview
 

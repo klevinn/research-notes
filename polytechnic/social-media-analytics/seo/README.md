@@ -1,4 +1,4 @@
-# 05 – Search Engine Optimisation
+# 05 - Search Engine Optimisation
 
 ## Overview
 

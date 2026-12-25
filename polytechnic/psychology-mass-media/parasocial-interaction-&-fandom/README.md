@@ -1,4 +1,4 @@
-# Week 13 – Parasocial Interaction & Fandom I
+# Week 13 - Parasocial Interaction & Fandom I
 
 ## Overview
 
@@ -43,9 +43,9 @@ The slides discuss how stalking can become harmful and how information shared th
 
 The lecture introduces a theory developed by Lynn McCutcheon and colleagues that describes three levels of celebrity worship:
 
-1. Entertainment–Social.
-2. Intense–Personal.
-3. Borderline–Pathological.
+1. Entertainment-Social.
+2. Intense-Personal.
+3. Borderline-Pathological.
 
 These levels represent different degrees and characteristics of celebrity attachment.
 
@@ -53,7 +53,7 @@ These levels represent different degrees and characteristics of celebrity attach
 
 The supplied completed ICA 2 report discusses parasocial interaction and celebrity worship, including both positive and negative influences.
 
-# Week 14 – Parasocial Interaction & Fandom II
+## Week 14 - Parasocial Interaction & Fandom II
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 04 – Use Case Description
+# 04 - Use Case Description
 
 ## Overview
 
@@ -45,6 +45,6 @@ They should refer to the relevant step in the main flow and explain how the inte
 
 ## Related Practical
 
-**Practical 03 – Writing Use Case Descriptions**
+**Practical 03 - Writing Use Case Descriptions**
 
 The practical applies Use Case Description guidelines to the Student Attendance System, including the use cases for entering student attendance and generating an attendance summary report.

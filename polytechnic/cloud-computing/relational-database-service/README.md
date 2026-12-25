@@ -1,4 +1,4 @@
-# 06 – Relational Database Service (RDS)
+# 06 - Relational Database Service (RDS)
 
 **Original material:** `06_81002_RDS.pdf`
 

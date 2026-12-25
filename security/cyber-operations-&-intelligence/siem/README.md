@@ -50,7 +50,7 @@ This baseline helps the SIEM identify activity that differs from expected condit
 
 The lecture introduces several SIEM operation models.
 
-### 3.1 Basic Model – Rules-Based
+### 3.1 Basic Model - Rules-Based
 
 The rules-based model relies on predefined rules for known good and known bad events.
 

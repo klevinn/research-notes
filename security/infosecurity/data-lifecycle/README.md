@@ -1,4 +1,4 @@
-# 06 – Data Lifecycle
+# 06 - Data Lifecycle
 
 ## Overview
 

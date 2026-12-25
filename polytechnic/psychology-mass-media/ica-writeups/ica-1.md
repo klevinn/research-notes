@@ -1,4 +1,4 @@
-# ICA 1 – Fundamental Psychological Principles
+# ICA 1 - Fundamental Psychological Principles
 
 ## Overview
 
@@ -12,23 +12,23 @@ Its purpose is to assess learners' understanding of psychological concepts and t
 
 The guide specifies five compulsory questions:
 
-### Question 1 – Freudian Slips
+### Question 1 - Freudian Slips
 - Explain the concept of Freudian slips.
 - Reflect on an occasion when you or someone else experienced one and explain a possible reason.
 
-### Question 2 – Defence Mechanisms
+### Question 2 - Defence Mechanisms
 - Explain the concept of defence mechanisms.
 - Reflect on an occasion when one was applied and explain a possible reason.
 
-### Question 3 – Reinforcement
+### Question 3 - Reinforcement
 - Explain reinforcement.
 - Provide an example of how it can be applied in daily life.
 
-### Question 4 – Punishment
+### Question 4 - Punishment
 - Explain punishment.
 - Provide an example of how it can be applied in daily life.
 
-### Question 5 – Maslow's Hierarchy of Needs
+### Question 5 - Maslow's Hierarchy of Needs
 - Describe Maslow's Hierarchy of Needs.
 - Identify one level and explain its relevance to you.
 
@@ -41,8 +41,8 @@ The project aims to assess whether learners can:
 
 ## Related Lectures
 
-- Week 04 – Fundamental Psychological Principles I.
-- Week 05 – Fundamental Psychological Principles II.
+- Week 04 - Fundamental Psychological Principles I.
+- Week 05 - Fundamental Psychological Principles II.
 
 ## Original Material
 

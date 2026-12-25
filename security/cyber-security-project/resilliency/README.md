@@ -1,4 +1,4 @@
-# 04 – Resiliency and Incident Response
+# 04 - Resiliency and Incident Response
 
 ## Overview
 
@@ -6,7 +6,7 @@ This topic covers how organisations maintain the availability of their security 
 
 It introduces system resiliency, redundancy, load balancing, backup and restoration, and incident response processes.
 
-## Part A – System Resiliency
+## Part A - System Resiliency
 
 ### 1. Why Resiliency Is Important
 
@@ -59,7 +59,7 @@ The lecture highlights several considerations:
 - Encrypt backups to reduce the risk of data exposure if backup media is lost or stolen.
 - Protect encryption keys through appropriate key management.
 
-## Part B – Incident Response
+## Part B - Incident Response
 
 The lecture introduces the incident response process and its major stages:
 

@@ -1,4 +1,4 @@
-# 03 – Protocol and Layer 2 Security
+# 03 - Protocol and Layer 2 Security
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# 06 – Influencer Analytics
+# 06 - Influencer Analytics
 
 ## Overview
 

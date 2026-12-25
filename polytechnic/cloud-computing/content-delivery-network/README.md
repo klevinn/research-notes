@@ -1,4 +1,4 @@
-# 08 – Content Delivery Network (CDN)
+# 08 - Content Delivery Network (CDN)
 
 **Original material:** `08_81005_CDN.pdf`
 

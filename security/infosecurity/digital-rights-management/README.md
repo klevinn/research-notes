@@ -1,4 +1,4 @@
-# 08 – Digital Rights Management
+# 08 - Digital Rights Management
 
 ## Overview
 

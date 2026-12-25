@@ -1,4 +1,4 @@
-# Week 06 – Media Violence
+# Week 06 - Media Violence
 
 ## Overview
 

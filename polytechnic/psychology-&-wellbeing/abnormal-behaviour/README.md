@@ -1,4 +1,4 @@
-# 02 – Evaluating Abnormal Behaviour
+# 02 - Evaluating Abnormal Behaviour
 
 ## Overview
 

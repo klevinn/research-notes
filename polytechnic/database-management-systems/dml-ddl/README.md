@@ -1,4 +1,4 @@
-# 13 – SQL: DML and DDL
+# 13 - SQL: DML and DDL
 
 ## Overview
 
@@ -32,7 +32,7 @@ The lecture and associated practical material cover objects such as tables, view
 
 ## Related Practical
 
-**Practical 13 – SQL Insert, Update, Delete and DDL**
+**Practical 13 - SQL Insert, Update, Delete and DDL**
 
 The practical applies these concepts using a hotel booking database. Activities include:
 - Creating tables.

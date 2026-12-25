@@ -1,4 +1,4 @@
-# 05 – Firewalls and Security Operations
+# 05 - Firewalls and Security Operations
 
 ## Overview
 
@@ -19,22 +19,21 @@ The course also includes practical resources related to pfSense configuration an
 
 The supplementary document *What Does a SOC Do?* describes a tiered structure for security incident handling.
 
-### Tier 1 – Triage
+### Tier 1 - Triage
 - Monitors event logs for suspicious activity.
 - Collects relevant information.
 - Escalates suspicious activity for further investigation.
 
-### Tier 2 – Investigation
+### Tier 2 - Investigation
 - Investigates suspicious activity in greater depth.
 - Determines the nature and extent of a threat.
 - Coordinates responses to remediate issues.
 
-### Tier 3 – Threat Hunting
+### Tier 3 - Threat Hunting
 - Supports complex incident response.
 - Examines forensic and telemetry data.
 - Searches for threats that detection software may not have identified.
 
-## Related Project Resources
+## Repository Scope
 
-- [pfSense Basic Setup](../Project/Implementation-Resources/)
-- [VMware Virtual Network Editor](../Project/Implementation-Resources/)
+No implementation resources or downloadable setup artefacts are included in this repository.

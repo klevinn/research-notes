@@ -1,4 +1,4 @@
-# Topic 01 – Networking Today
+# Topic 01 - Networking Today
 
 ## 1. Introduction to Networking
 

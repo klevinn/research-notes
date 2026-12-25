@@ -1,4 +1,4 @@
-# Week 12 – Adolescents & Media
+# Week 12 - Adolescents & Media
 
 ## Overview
 

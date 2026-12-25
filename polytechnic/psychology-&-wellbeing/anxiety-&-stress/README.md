@@ -1,4 +1,4 @@
-# 05 – Anxiety and Stress-Related Disorders
+# 05 - Anxiety and Stress-Related Disorders
 
 ## Overview
 

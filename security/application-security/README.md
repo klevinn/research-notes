@@ -1,4 +1,4 @@
-# IT2555 – Applications Security Project
+# IT2555 - Applications Security Project
 
 This repository contains learning notes and project documentation for **IT2555 Applications Security Project**, based on the AY2022 Semester 1 materials from Nanyang Polytechnic's Diploma in Cyber Security and Forensics.
 

@@ -1,4 +1,4 @@
-# 07 – Normalization
+# 07 - Normalization
 
 ## Overview
 
@@ -23,6 +23,8 @@ The lecture explains how redundant data can cause:
 
 These problems arise when the same information is stored repeatedly or when unrelated facts are combined in a table.
 
+Consider a table that stores `StudentID`, `StudentName`, `CourseCode`, and `CourseTitle`. If a student's name is repeated for every course they take, changing the name requires updating several rows. If course details are stored in a student's row, adding a course before any student enrols may be difficult. Separating student details and course details reduces these repeated facts and allows relationships to be represented by a join table.
+
 ### 3. Functional Dependencies
 
 A functional dependency describes a relationship between attributes in a relation.
@@ -36,6 +38,14 @@ The lecture covers the normalization process and the normal forms used to organi
 ### 5. Third Normal Form
 
 The material focuses on decomposing relations to achieve Third Normal Form (3NF).
+
+The three main conditions discussed in this topic are:
+
+1. The relation is in First Normal Form: each attribute contains one value for each row and the table has no repeating groups.
+2. It is in Second Normal Form: it is in First Normal Form and every non-key attribute depends on the whole primary key, not only part of a composite key.
+3. It is in Third Normal Form: it is in Second Normal Form and no non-key attribute depends on another non-key attribute.
+
+For example, storing `CourseCode`, `LecturerName`, and `LecturerEmail` in a course-enrolment table mixes course facts with lecturer facts. A separate lecturer table can be referenced by lecturer identity. The resulting joins must be designed with the expected query patterns and performance requirements in mind; normalization is a design technique, not a requirement to remove every repeated value.
 
 ## Key Takeaway
 

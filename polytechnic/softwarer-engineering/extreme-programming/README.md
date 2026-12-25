@@ -1,4 +1,4 @@
-# 16 – Extreme Programming
+# 16 - Extreme Programming
 
 ## Overview
 

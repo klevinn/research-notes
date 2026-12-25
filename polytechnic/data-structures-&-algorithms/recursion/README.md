@@ -1,4 +1,4 @@
-# 05 – Recursion
+# 05 - Recursion
 
 ## Overview
 

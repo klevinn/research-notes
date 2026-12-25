@@ -1,4 +1,4 @@
-# 04 – Implementing Group Policy Objects
+# 04 - Implementing Group Policy Objects
 
 ## Overview
 

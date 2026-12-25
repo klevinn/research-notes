@@ -1,4 +1,4 @@
-# 07 – Network Address Translation
+# 07 - Network Address Translation
 
 ## Overview
 
